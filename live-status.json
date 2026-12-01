@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:13:19.372Z",
+  "updatedAt": "2026-12-01T16:24:37.690Z",
   "degraded": false,
   "live": [
     {
@@ -72,6 +72,54 @@
   "upcoming": [],
   "latestVideos": [
     {
+      "channelSlug": "utsunomiya-zoo",
+      "channelName": "宇都宮動物園",
+      "facilitySlug": "utsunomiya-zoo",
+      "videoId": "Rm2Mu2Z-AyI",
+      "title": "【ヨーロッパオオヤマネコ＆ねこ園長さんた】耳の房毛はセンサー？クリスマスに来た猫が園長になるまで｜宇都宮動物園",
+      "published": "2026-12-01T15:01:13+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "H32eRyM-FuY",
+      "title": "I Offered Capybaras Some Coffee… Nobody Wanted It! ☕😂",
+      "published": "2026-12-01T11:00:20+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "CHcl2F8lImQ",
+      "title": "バナナもしっかりと食べてくれるコモンおばあちゃん♪#shorts #猿 #おばあちゃん",
+      "published": "2026-12-01T08:05:19+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "He2_BDYVURA",
+      "title": "お店で一番廃棄されやすい葉物野菜・・・。動物達にとっては貴重なごはんとなります♪",
+      "published": "2026-12-01T07:26:06+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "Ug9a9vEZbnU",
+      "title": "朝からもりもりと小松菜を頬張るくるみおばあちゃん♫#shorts #猿 #動物",
+      "published": "2026-12-01T04:30:57+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "8J4j5zdpoFU",
+      "title": "Personal Fountain 😂專屬小噴泉 😂",
+      "published": "2026-12-01T04:10:32+00:00"
+    },
+    {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
       "facilitySlug": "kusatsu-nettaiken",
@@ -120,28 +168,12 @@
       "published": "2026-11-29T08:52:39+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "FnOWVsntr7o",
-      "title": "雪山でもエサをねだるニホンザル達♪#shorts #ニホンザル #動物園",
-      "published": "2026-11-29T07:26:20+00:00"
-    },
-    {
       "channelSlug": "biopark",
       "channelName": "長崎バイオパーク公式",
       "facilitySlug": "nagasaki-biopark",
       "videoId": "UbNHFbSVi4k",
       "title": "カピバラのクリスマスツリー&露天風呂",
       "published": "2026-11-29T06:36:16+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "u-dmEOsyHT0",
-      "title": "今日は体調がよろしいコモンおばあちゃん♫#shorts #おばあちゃん #猿",
-      "published": "2026-11-29T03:36:16+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
@@ -160,36 +192,12 @@
       "published": "2026-11-28T10:00:09+00:00"
     },
     {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "jbgYRvCp5o0",
-      "title": "4 Capybaras, 1 Luxury Spa 😂🛁",
-      "published": "2026-11-28T09:55:32+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "nt2MeMKcCzs",
-      "title": "カメラ慣れしているよっちゃん。動画撮影にとても協力的すぎるがあまりこんな出来事が。全体を撮りたいのに自らカメラに向かってきちゃいました😄#動物園 #サル #ヨザル #nightmonkey #zoo",
-      "published": "2026-11-28T08:15:45+00:00"
-    },
-    {
       "channelSlug": "uminonakamichi-doubutsu-no-mori",
       "channelName": "海の中道「動物の森」",
       "facilitySlug": "uminonakamichi-park",
       "videoId": "Z2YeuFZK__Q",
       "title": "コソコソ餌をもらうラマ",
       "published": "2026-11-28T03:00:04+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "qqufYoFTIDE",
-      "title": "Capybara’s Dental Check-up 🦷😂 | 水豚的牙齒檢查",
-      "published": "2026-11-27T14:15:08+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
@@ -286,14 +294,6 @@
       "videoId": "O49LEq7jYnk",
       "title": "【フラミンゴ特集】なぜピンク？なぜ片足？宇都宮動物園のフラミンゴに密着！",
       "published": "2026-09-22T04:52:45+00:00"
-    },
-    {
-      "channelSlug": "utsunomiya-zoo",
-      "channelName": "宇都宮動物園",
-      "facilitySlug": "utsunomiya-zoo",
-      "videoId": "Ye9LzfbAVqk",
-      "title": "【栃木・夏休み特集】動物園・夜の遊園地・プール！宇都宮動物園",
-      "published": "2026-07-24T01:00:06+00:00"
     },
     {
       "channelSlug": "saitama-childrens-zoo",
