@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:24:37.690Z",
+  "updatedAt": "2026-12-02T14:00:11.063Z",
   "degraded": false,
   "live": [
     {
@@ -72,6 +72,30 @@
   "upcoming": [],
   "latestVideos": [
     {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "XRTL12V4MO4",
+      "title": "They Ignored My Coffee… But Grass? They LOVE It! 😂🦫",
+      "published": "2026-12-02T11:45:36+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "4i57Zq69xzA",
+      "title": "【生後2週間】バケツにすっぽり収まるモルモットの赤ちゃんの体重測定が可愛すぎた",
+      "published": "2026-12-02T10:00:10+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "EaB_Fh8oJt0",
+      "title": "ニホンザルのモン次にプレゼント頂きました♪#shorts #ニホンザル #猿",
+      "published": "2026-12-02T08:04:21+00:00"
+    },
+    {
       "channelSlug": "utsunomiya-zoo",
       "channelName": "宇都宮動物園",
       "facilitySlug": "utsunomiya-zoo",
@@ -120,14 +144,6 @@
       "published": "2026-12-01T04:10:32+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "CKIOaeQ4E4w",
-      "title": "レンジ君は時々、朝にひとっ風呂浴びてから出勤しています😄#動物園 #イグアナ #朝風呂 #iguana #zoo",
-      "published": "2026-11-30T08:06:27+00:00"
-    },
-    {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
       "facilitySlug": null,
@@ -142,14 +158,6 @@
       "videoId": "llS8iBRL2XI",
       "title": "プールに水が溜まるのが待ちきれません🤣 #池田動物園 #岡山 #マゼランペンギン",
       "published": "2026-11-29T11:00:28+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "iGPLonMvOfc",
-      "title": "Welcome to Capybara Grass Academy! 🥬🐾 #Shorts",
-      "published": "2026-11-29T10:15:27+00:00"
     },
     {
       "channelSlug": "biopark",
@@ -182,14 +190,6 @@
       "videoId": "NkDXdkQP82Q",
       "title": "ペロンペロンペロン👅 #池田動物園 #岡山 #ホワイトタイガー #サンちゃん",
       "published": "2026-11-28T11:00:05+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "UcjE4k3Zgjw",
-      "title": "熊本のファンが動物たちのために育ててくれた「大好物」をプレゼントしたらリアクションが最高すぎた！🍠",
-      "published": "2026-11-28T10:00:09+00:00"
     },
     {
       "channelSlug": "uminonakamichi-doubutsu-no-mori",
