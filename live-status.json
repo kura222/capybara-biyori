@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:13:55.555Z",
+  "updatedAt": "2026-12-05T01:10:50.964Z",
   "degraded": false,
   "live": [
     {
@@ -83,6 +83,14 @@
   ],
   "upcoming": [],
   "latestVideos": [
+    {
+      "channelSlug": "saitama-childrens-zoo",
+      "channelName": "埼玉県こども動物自然公園",
+      "facilitySlug": "saitama-childrens-zoo",
+      "videoId": "DTVssPbuzJo",
+      "title": "コアラ・オオカンガルー来園40周年おめでとうございます！～金沢動物園へのお便り～",
+      "published": "2026-12-05T00:00:08+00:00"
+    },
     {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
@@ -330,14 +338,6 @@
       "videoId": "KLEARSKYvxM",
       "title": "フェルトでつくるハダカデバネズミ",
       "published": "2026-06-21T04:00:05+00:00"
-    },
-    {
-      "channelSlug": "saitama-childrens-zoo",
-      "channelName": "埼玉県こども動物自然公園",
-      "facilitySlug": "saitama-childrens-zoo",
-      "videoId": "E7Q_od9vm6s",
-      "title": "W杯「日本vsチュニジア」グンディに予想してもらいました！",
-      "published": "2026-06-20T05:58:24+00:00"
     }
   ]
 }
