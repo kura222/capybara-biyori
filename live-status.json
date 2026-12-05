@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:10:50.964Z",
+  "updatedAt": "2026-12-05T09:30:46.453Z",
   "degraded": false,
   "live": [
     {
@@ -34,15 +34,15 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "YsSuCdbjptw",
+      "videoId": "zMYdgM0pmvw",
       "title": "【24時間生中継】キタイワトビペンギンの赤ちゃん成長中（カメラ２）",
-      "startedAt": "2026-12-04T10:38:00Z"
+      "startedAt": "2026-12-05T09:30:33Z"
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "b2xxHmVulfI",
+      "videoId": "mw1CkdmpGA0",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん まもなく誕生！（カメラ１）",
-      "startedAt": "2026-12-04T10:18:36Z"
+      "startedAt": "2026-12-05T09:18:21Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -81,8 +81,23 @@
       "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "channelSlug": "biopark",
+      "videoId": "k121XIHqZxY",
+      "title": "【ハロウィン】ちょうど頭が入りそうなおばけカボチャをモルモットたちの前に置いてみた結果…！【ジャックオランタン】",
+      "scheduledAt": "2026-12-05T10:00:00Z"
+    }
+  ],
   "latestVideos": [
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "PQZyV7JwZkQ",
+      "title": "※この投稿は写真じゃなくて動画です。クランウェルツノガエルはこのように待ち伏せをして、獲物を捕らえるカエルです🐸#動物園 #クランウェルツノガエル #ツノガエル #hornedfrog #zoo",
+      "published": "2026-12-05T08:14:30+00:00"
+    },
     {
       "channelSlug": "saitama-childrens-zoo",
       "channelName": "埼玉県こども動物自然公園",
@@ -140,12 +155,12 @@
       "published": "2026-12-03T10:25:08+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "ess8PFULph0",
-      "title": "ちょこんと座って、目を細めウトウトしているフェネックのパンちゃん🦊#動物園 #フェネック #キツネ #fennecfox #zoo",
-      "published": "2026-12-03T08:02:57+00:00"
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "k121XIHqZxY",
+      "title": "【ハロウィン】ちょうど頭が入りそうなおばけカボチャをモルモットたちの前に置いてみた結果…！【ジャックオランタン】",
+      "published": "2026-12-03T01:57:09+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
@@ -194,14 +209,6 @@
       "videoId": "p4RmoHvZM5U",
       "title": "【LIVE】PAW総選挙結果発表〜‼️全105頭の頂点が決定🎉",
       "published": "2026-11-29T08:52:39+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "UbNHFbSVi4k",
-      "title": "カピバラのクリスマスツリー&露天風呂",
-      "published": "2026-11-29T06:36:16+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
