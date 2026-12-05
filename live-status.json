@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:30:46.453Z",
+  "updatedAt": "2026-12-05T18:36:33.992Z",
   "degraded": false,
   "live": [
     {
@@ -81,15 +81,16 @@
       "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [
+  "upcoming": [],
+  "latestVideos": [
     {
       "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
       "videoId": "k121XIHqZxY",
       "title": "【ハロウィン】ちょうど頭が入りそうなおばけカボチャをモルモットたちの前に置いてみた結果…！【ジャックオランタン】",
-      "scheduledAt": "2026-12-05T10:00:00Z"
-    }
-  ],
-  "latestVideos": [
+      "published": "2026-12-05T10:00:09+00:00"
+    },
     {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
@@ -153,14 +154,6 @@
       "videoId": "IOjfi0w-Sug",
       "title": "I'm Here for the Sun ☀️🐹 | Capybara Doesn't Care 😂",
       "published": "2026-12-03T10:25:08+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "k121XIHqZxY",
-      "title": "【ハロウィン】ちょうど頭が入りそうなおばけカボチャをモルモットたちの前に置いてみた結果…！【ジャックオランタン】",
-      "published": "2026-12-03T01:57:09+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
