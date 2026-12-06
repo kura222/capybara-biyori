@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:45:17.777Z",
+  "updatedAt": "2026-12-06T08:31:01.786Z",
   "degraded": false,
   "live": [
     {
@@ -34,15 +34,15 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "zMYdgM0pmvw",
-      "title": "【24時間生中継】キタイワトビペンギンの赤ちゃん成長中（カメラ２）",
-      "startedAt": "2026-12-05T09:30:33Z"
+      "videoId": "l5z6HQfeCWI",
+      "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
+      "startedAt": "2026-12-06T05:03:06Z"
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "mw1CkdmpGA0",
-      "title": "【24時間生中継】コガタペンギンの赤ちゃん まもなく誕生！（カメラ１）",
-      "startedAt": "2026-12-05T09:18:21Z"
+      "videoId": "PPVqbzbD-00",
+      "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（カメラ１）",
+      "startedAt": "2026-12-06T03:52:48Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -84,6 +84,30 @@
   "upcoming": [],
   "latestVideos": [
     {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "ZqN9G8YgtX4",
+      "title": "意外と立つことが多いアルマジロのジローラモくん♫#shorts #アルマジロ #動物",
+      "published": "2026-12-06T08:07:47+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "n8KqLAt5MVQ",
+      "title": "雨の日PAW配信‼️",
+      "published": "2026-12-06T06:39:01+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "whae5m0soB8",
+      "title": "欲張りくるみおばあちゃん♫#shorts #猿 #動物園",
+      "published": "2026-12-06T04:06:59+00:00"
+    },
+    {
       "channelSlug": "biopark",
       "channelName": "長崎バイオパーク公式",
       "facilitySlug": "nagasaki-biopark",
@@ -122,22 +146,6 @@
       "videoId": "RdcffjUxgmc",
       "title": "コモンおばあちゃんの長生きの秘訣は特別な腸内細菌だった！？#shorts #おばあちゃん #腸内細菌",
       "published": "2026-12-04T08:51:18+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "x92gfhgQkcc",
-      "title": "検査結果で判明！コモンおばあちゃんの腸内細菌には他にはいない優れものがいた！！",
-      "published": "2026-12-04T08:23:07+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "CBbokztyhno",
-      "title": "美味しいの鳴き声がとまらないヨザルのよっちゃん♫#shorts #猿 #動物",
-      "published": "2026-12-04T04:36:44+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
@@ -194,14 +202,6 @@
       "videoId": "4QxI0oYviJo",
       "title": "テラス🦫のムームーパンチ！【ライブハイライト】",
       "published": "2026-11-29T10:00:35+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "p4RmoHvZM5U",
-      "title": "【LIVE】PAW総選挙結果発表〜‼️全105頭の頂点が決定🎉",
-      "published": "2026-11-29T08:52:39+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
