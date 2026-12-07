@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:54:10.901Z",
+  "updatedAt": "2026-12-07T06:09:54.255Z",
   "degraded": false,
   "live": [
     {
@@ -34,9 +34,9 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "r1-ahJp_jBU",
+      "videoId": "jG258j8hcYs",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-06T10:41:32Z"
+      "startedAt": "2026-12-07T00:59:28Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -77,6 +77,14 @@
   ],
   "upcoming": [],
   "latestVideos": [
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "gSUJGR-KxgQ",
+      "title": "ニホンザルの可愛い連結♫",
+      "published": "2026-12-07T04:00:42+00:00"
+    },
     {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
@@ -148,14 +156,6 @@
       "videoId": "Tu6UNeo6Cq8",
       "title": "GET LOST, IDIOTS! 😂🐑 | Capybara vs. 5 Sheep #asmrvideo",
       "published": "2026-12-04T13:00:29+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "RdcffjUxgmc",
-      "title": "コモンおばあちゃんの長生きの秘訣は特別な腸内細菌だった！？#shorts #おばあちゃん #腸内細菌",
-      "published": "2026-12-04T08:51:18+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
