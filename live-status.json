@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:09:54.255Z",
+  "updatedAt": "2026-12-07T20:01:05.505Z",
   "degraded": false,
   "live": [
     {
@@ -34,9 +34,9 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "jG258j8hcYs",
+      "videoId": "RTVzOaLh06U",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-07T00:59:28Z"
+      "startedAt": "2026-12-07T09:33:29Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -77,6 +77,22 @@
   ],
   "upcoming": [],
   "latestVideos": [
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "jxI-2x1PYmo",
+      "title": "My Little Favorite ❤️ | 我最喜歡的小可愛",
+      "published": "2026-12-07T12:10:00+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "CcqYPyaHshg",
+      "title": "パイプからこんにちは😃のぺーっとしたこの子はオレンジキャットというナマズのなかまです！#動物園 #オレンジキャット #ナマズ #zoo #catfish",
+      "published": "2026-12-07T08:00:39+00:00"
+    },
     {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
@@ -134,14 +150,6 @@
       "published": "2026-12-05T10:00:09+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "PQZyV7JwZkQ",
-      "title": "※この投稿は写真じゃなくて動画です。クランウェルツノガエルはこのように待ち伏せをして、獲物を捕らえるカエルです🐸#動物園 #クランウェルツノガエル #ツノガエル #hornedfrog #zoo",
-      "published": "2026-12-05T08:14:30+00:00"
-    },
-    {
       "channelSlug": "saitama-childrens-zoo",
       "channelName": "埼玉県こども動物自然公園",
       "facilitySlug": "saitama-childrens-zoo",
@@ -164,14 +172,6 @@
       "videoId": "z4bg3p78Dpo",
       "title": "What Are You Waiting For? A Thank-You? 😂 | 你還在等什麼？等我說謝謝嗎？",
       "published": "2026-12-04T03:45:18+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "IOjfi0w-Sug",
-      "title": "I'm Here for the Sun ☀️🐹 | Capybara Doesn't Care 😂",
-      "published": "2026-12-03T10:25:08+00:00"
     },
     {
       "channelSlug": "biopark",
