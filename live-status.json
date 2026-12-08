@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:01:05.505Z",
+  "updatedAt": "2026-12-08T06:49:17.409Z",
   "degraded": false,
   "live": [
     {
@@ -34,9 +34,9 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "RTVzOaLh06U",
+      "videoId": "Tgc_Sa5jYc8",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-07T09:33:29Z"
+      "startedAt": "2026-12-08T02:28:39Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -75,8 +75,23 @@
       "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "channelSlug": "biopark",
+      "videoId": "roH1G27eL-0",
+      "title": "はじめまして！生まれたてモルモット赤ちゃんの体重測定と見分け方を紹介します",
+      "scheduledAt": "2026-12-09T10:00:00Z"
+    }
+  ],
   "latestVideos": [
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "c_LEyOQhWzY",
+      "title": "潰したバナナをパクパク食べるコモンおばあちゃん♫#shorts #コモンマーモセット #おばあちゃん",
+      "published": "2026-12-08T03:43:38+00:00"
+    },
     {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
@@ -134,14 +149,6 @@
       "published": "2026-12-06T06:39:01+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "whae5m0soB8",
-      "title": "欲張りくるみおばあちゃん♫#shorts #猿 #動物園",
-      "published": "2026-12-06T04:06:59+00:00"
-    },
-    {
       "channelSlug": "biopark",
       "channelName": "長崎バイオパーク公式",
       "facilitySlug": "nagasaki-biopark",
@@ -177,6 +184,14 @@
       "channelSlug": "biopark",
       "channelName": "長崎バイオパーク公式",
       "facilitySlug": "nagasaki-biopark",
+      "videoId": "roH1G27eL-0",
+      "title": "はじめまして！生まれたてモルモット赤ちゃんの体重測定と見分け方を紹介します",
+      "published": "2026-12-03T02:55:25+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
       "videoId": "4i57Zq69xzA",
       "title": "【生後2週間】バケツにすっぽり収まるモルモットの赤ちゃんの体重測定が可愛すぎた",
       "published": "2026-12-02T10:00:10+00:00"
@@ -196,14 +211,6 @@
       "videoId": "llS8iBRL2XI",
       "title": "プールに水が溜まるのが待ちきれません🤣 #池田動物園 #岡山 #マゼランペンギン",
       "published": "2026-11-29T11:00:28+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "4QxI0oYviJo",
-      "title": "テラス🦫のムームーパンチ！【ライブハイライト】",
-      "published": "2026-11-29T10:00:35+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
