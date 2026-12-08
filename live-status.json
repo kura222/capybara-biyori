@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:49:17.409Z",
+  "updatedAt": "2026-12-08T19:17:17.131Z",
   "degraded": false,
   "live": [
     {
@@ -34,9 +34,9 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "Tgc_Sa5jYc8",
+      "videoId": "5XTvU1QuTr0",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-08T02:28:39Z"
+      "startedAt": "2026-12-08T09:19:03Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -84,6 +84,22 @@
     }
   ],
   "latestVideos": [
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "gyBywzS8s_c",
+      "title": "A Little Love Underwater ❤️ | 水中的小小浪漫",
+      "published": "2026-12-08T11:30:19+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "CKWcncEgqbY",
+      "title": "白菜を食べるカピバラの咀嚼音♫#shorts #asmr #カピバラ",
+      "published": "2026-12-08T08:09:59+00:00"
+    },
     {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
@@ -133,14 +149,6 @@
       "published": "2026-12-06T11:00:22+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "ZqN9G8YgtX4",
-      "title": "意外と立つことが多いアルマジロのジローラモくん♫#shorts #アルマジロ #動物",
-      "published": "2026-12-06T08:07:47+00:00"
-    },
-    {
       "channelSlug": "biopark",
       "channelName": "長崎バイオパーク公式",
       "facilitySlug": "nagasaki-biopark",
@@ -171,14 +179,6 @@
       "videoId": "Tu6UNeo6Cq8",
       "title": "GET LOST, IDIOTS! 😂🐑 | Capybara vs. 5 Sheep #asmrvideo",
       "published": "2026-12-04T13:00:29+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "z4bg3p78Dpo",
-      "title": "What Are You Waiting For? A Thank-You? 😂 | 你還在等什麼？等我說謝謝嗎？",
-      "published": "2026-12-04T03:45:18+00:00"
     },
     {
       "channelSlug": "biopark",
