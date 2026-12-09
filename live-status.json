@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:13:13.479Z",
+  "updatedAt": "2026-12-09T18:12:50.711Z",
   "degraded": false,
   "live": [
     {
@@ -34,9 +34,9 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "P8hLA3IVeM8",
+      "videoId": "dJLIGSchXFw",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-09T01:33:59Z"
+      "startedAt": "2026-12-09T09:53:26Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -75,15 +75,40 @@
       "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [
+  "upcoming": [],
+  "latestVideos": [
     {
       "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
       "videoId": "roH1G27eL-0",
       "title": "はじめまして！生まれたてモルモット赤ちゃんの体重測定と見分け方を紹介します",
-      "scheduledAt": "2026-12-09T10:00:00Z"
-    }
-  ],
-  "latestVideos": [
+      "published": "2026-12-09T10:00:10+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "amYWN3oEC7I",
+      "title": "抜け殻をもぐもぐするヒョウモントカゲモドキ♪#shorts #レオパ #ヒョウモントカゲモドキ",
+      "published": "2026-12-09T08:14:12+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "Vhtsg4J5RaU",
+      "title": "寿命を超えても元気なおばあちゃん猿トリオ♪病気を乗り越え無事に復活です！！",
+      "published": "2026-12-09T07:23:38+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "Q8JkI4BB4uk",
+      "title": "フードのご支援に喜ぶハリネズミ♫#shorts #ハリネズミ #hedgehog",
+      "published": "2026-12-09T05:12:41+00:00"
+    },
     {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
@@ -101,36 +126,12 @@
       "published": "2026-12-08T08:09:59+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "c_LEyOQhWzY",
-      "title": "潰したバナナをパクパク食べるコモンおばあちゃん♫#shorts #コモンマーモセット #おばあちゃん",
-      "published": "2026-12-08T03:43:38+00:00"
-    },
-    {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
       "facilitySlug": null,
       "videoId": "jxI-2x1PYmo",
       "title": "My Little Favorite ❤️ | 我最喜歡的小可愛",
       "published": "2026-12-07T12:10:00+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "CcqYPyaHshg",
-      "title": "パイプからこんにちは😃のぺーっとしたこの子はオレンジキャットというナマズのなかまです！#動物園 #オレンジキャット #ナマズ #zoo #catfish",
-      "published": "2026-12-07T08:00:39+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "gSUJGR-KxgQ",
-      "title": "ニホンザルの可愛い連結♫",
-      "published": "2026-12-07T04:00:42+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
@@ -179,14 +180,6 @@
       "videoId": "Tu6UNeo6Cq8",
       "title": "GET LOST, IDIOTS! 😂🐑 | Capybara vs. 5 Sheep #asmrvideo",
       "published": "2026-12-04T13:00:29+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "roH1G27eL-0",
-      "title": "はじめまして！生まれたてモルモット赤ちゃんの体重測定と見分け方を紹介します",
-      "published": "2026-12-03T02:55:25+00:00"
     },
     {
       "channelSlug": "biopark",
