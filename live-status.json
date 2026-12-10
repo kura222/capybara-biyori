@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:12:50.711Z",
+  "updatedAt": "2026-12-10T07:47:45.331Z",
   "degraded": false,
   "live": [
     {
@@ -34,9 +34,15 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "dJLIGSchXFw",
+      "videoId": "PeU28dDHmoI",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-09T09:53:26Z"
+      "startedAt": "2026-12-10T02:26:25Z"
+    },
+    {
+      "channelSlug": "adventure-world",
+      "videoId": "nMmskP68N34",
+      "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（横角度）",
+      "startedAt": "2026-12-10T00:06:38Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -78,6 +84,14 @@
   "upcoming": [],
   "latestVideos": [
     {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "6qh7LYka1xI",
+      "title": "にんじんパリパリ♪#shorts #猿 #おばあちゃん",
+      "published": "2026-12-10T04:45:12+00:00"
+    },
+    {
       "channelSlug": "biopark",
       "channelName": "長崎バイオパーク公式",
       "facilitySlug": "nagasaki-biopark",
@@ -116,14 +130,6 @@
       "videoId": "gyBywzS8s_c",
       "title": "A Little Love Underwater ❤️ | 水中的小小浪漫",
       "published": "2026-12-08T11:30:19+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "CKWcncEgqbY",
-      "title": "白菜を食べるカピバラの咀嚼音♫#shorts #asmr #カピバラ",
-      "published": "2026-12-08T08:09:59+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
