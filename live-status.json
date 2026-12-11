@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:47:45.331Z",
+  "updatedAt": "2026-12-11T01:03:29.865Z",
   "degraded": false,
   "live": [
     {
@@ -34,15 +34,9 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "PeU28dDHmoI",
+      "videoId": "JE7v2tasTIs",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-10T02:26:25Z"
-    },
-    {
-      "channelSlug": "adventure-world",
-      "videoId": "nMmskP68N34",
-      "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（横角度）",
-      "startedAt": "2026-12-10T00:06:38Z"
+      "startedAt": "2026-12-10T10:46:01Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -84,6 +78,30 @@
   "upcoming": [],
   "latestVideos": [
     {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "G19dqAzi2e4",
+      "title": "First They Fight, Then They Kiss… 😂❤️ #asmr",
+      "published": "2026-12-10T11:35:15+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "4AntHuHKPVM",
+      "title": "全力お祝いエジプー🦆🎂【ライブハイライト】",
+      "published": "2026-12-10T10:00:27+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "IhvPX65NHUk",
+      "title": "飼育員特製フードを沢山食べてくれるコモンおばあちゃん♪#shorts #コモンマーモセット #猿",
+      "published": "2026-12-10T08:10:11+00:00"
+    },
+    {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
       "facilitySlug": "kusatsu-nettaiken",
@@ -114,14 +132,6 @@
       "videoId": "Vhtsg4J5RaU",
       "title": "寿命を超えても元気なおばあちゃん猿トリオ♪病気を乗り越え無事に復活です！！",
       "published": "2026-12-09T07:23:38+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "Q8JkI4BB4uk",
-      "title": "フードのご支援に喜ぶハリネズミ♫#shorts #ハリネズミ #hedgehog",
-      "published": "2026-12-09T05:12:41+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
@@ -178,22 +188,6 @@
       "videoId": "DTVssPbuzJo",
       "title": "コアラ・オオカンガルー来園40周年おめでとうございます！～金沢動物園へのお便り～",
       "published": "2026-12-05T00:00:08+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "Tu6UNeo6Cq8",
-      "title": "GET LOST, IDIOTS! 😂🐑 | Capybara vs. 5 Sheep #asmrvideo",
-      "published": "2026-12-04T13:00:29+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "4i57Zq69xzA",
-      "title": "【生後2週間】バケツにすっぽり収まるモルモットの赤ちゃんの体重測定が可愛すぎた",
-      "published": "2026-12-02T10:00:10+00:00"
     },
     {
       "channelSlug": "utsunomiya-zoo",
