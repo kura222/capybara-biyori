@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:52:18.836Z",
+  "updatedAt": "2026-12-12T08:34:00.811Z",
   "degraded": false,
   "live": [
     {
@@ -15,10 +15,10 @@
       "startedAt": "2025-11-05T14:22:02Z"
     },
     {
-      "channelSlug": "kiryugaoka-zoo",
-      "videoId": "1KOB5mvbvqk",
-      "title": "西エリア",
-      "startedAt": "2026-10-12T02:48:46Z"
+      "channelSlug": "biopark",
+      "videoId": "LfKhsnb3Lw4",
+      "title": "ミーアキャットの展示場作るよ～う　Part19.5",
+      "startedAt": "2026-12-12T08:14:20Z"
     },
     {
       "channelSlug": "kiryugaoka-zoo",
@@ -27,22 +27,10 @@
       "startedAt": "2026-08-19T00:41:35Z"
     },
     {
-      "channelSlug": "kiryugaoka-zoo",
-      "videoId": "mbmp7hmMG_Q",
-      "title": "東エリア スポット",
-      "startedAt": "2026-03-20T03:04:08Z"
-    },
-    {
       "channelSlug": "adventure-world",
-      "videoId": "jnwzmQ6ejUs",
+      "videoId": "vtZQMHiaPx8",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-11T10:19:12Z"
-    },
-    {
-      "channelSlug": "kumamoto-city-zoo-livecam",
-      "videoId": "iLsJ1R8iz78",
-      "title": "【熊本市動植物園】アフリカゾウ | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Elephant)",
-      "startedAt": "2026-03-31T00:45:06Z"
+      "startedAt": "2026-12-12T00:44:27Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -75,8 +63,55 @@
       "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "channelSlug": "biopark",
+      "videoId": "unRrlwtnKBU",
+      "title": "PAWの動物たちにピーマンをあげたら食いつきがすごすぎた🫑",
+      "scheduledAt": "2026-12-12T10:00:00Z"
+    }
+  ],
   "latestVideos": [
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "LfKhsnb3Lw4",
+      "title": "ミーアキャットの展示場作るよ～う　Part19.5",
+      "published": "2026-12-12T08:13:46+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "58NDh4rrS6M",
+      "title": "土管から覗くおちょぼ口😙ドルフィンモルミルスという古代魚で、芸なども覚えれるくらい頭のいい種類なんです🐟#動物園 #魚 #モルミルス #zoo #fish",
+      "published": "2026-12-12T08:09:44+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "QJXwQmsUBjw",
+      "title": "ミーアキャットの展示場つくるよ～　Part19",
+      "published": "2026-12-12T07:40:28+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "unRrlwtnKBU",
+      "title": "PAWの動物たちにピーマンをあげたら食いつきがすごすぎた🫑",
+      "published": "2026-12-12T01:06:22+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "KmhogALZ9QA",
+      "title": "The Art of Doing Nothing | Capybara Life",
+      "published": "2026-12-11T19:00:26+00:00"
+    },
     {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
@@ -118,36 +153,12 @@
       "published": "2026-12-10T11:35:15+00:00"
     },
     {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "4AntHuHKPVM",
-      "title": "全力お祝いエジプー🦆🎂【ライブハイライト】",
-      "published": "2026-12-10T10:00:27+00:00"
-    },
-    {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
       "facilitySlug": "kusatsu-nettaiken",
       "videoId": "IhvPX65NHUk",
       "title": "飼育員特製フードを沢山食べてくれるコモンおばあちゃん♪#shorts #コモンマーモセット #猿",
       "published": "2026-12-10T08:10:11+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "6qh7LYka1xI",
-      "title": "にんじんパリパリ♪#shorts #猿 #おばあちゃん",
-      "published": "2026-12-10T04:45:12+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "roH1G27eL-0",
-      "title": "はじめまして！生まれたてモルモット赤ちゃんの体重測定と見分け方を紹介します",
-      "published": "2026-12-09T10:00:10+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
@@ -158,28 +169,12 @@
       "published": "2026-12-08T11:30:19+00:00"
     },
     {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "jxI-2x1PYmo",
-      "title": "My Little Favorite ❤️ | 我最喜歡的小可愛",
-      "published": "2026-12-07T12:10:00+00:00"
-    },
-    {
       "channelSlug": "ikeda-zoo",
       "channelName": "池田動物園【公式】",
       "facilitySlug": "ikeda-zoo",
       "videoId": "dTWFZjpQd4c",
       "title": "ベニイロフラミンゴの一コマ #池田動物園 #岡山 #ベニイロフラミンゴ",
       "published": "2026-12-06T11:00:22+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "n8KqLAt5MVQ",
-      "title": "雨の日PAW配信‼️",
-      "published": "2026-12-06T06:39:01+00:00"
     },
     {
       "channelSlug": "saitama-childrens-zoo",
