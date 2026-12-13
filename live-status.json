@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:34:00.811Z",
+  "updatedAt": "2026-12-13T00:51:37.906Z",
   "degraded": false,
   "live": [
     {
@@ -15,10 +15,16 @@
       "startedAt": "2025-11-05T14:22:02Z"
     },
     {
-      "channelSlug": "biopark",
-      "videoId": "LfKhsnb3Lw4",
-      "title": "ミーアキャットの展示場作るよ～う　Part19.5",
-      "startedAt": "2026-12-12T08:14:20Z"
+      "channelSlug": "kiryugaoka-zoo",
+      "videoId": "PhfWzO98a20",
+      "title": "東エリア スポット",
+      "startedAt": "2026-12-12T12:41:55Z"
+    },
+    {
+      "channelSlug": "kiryugaoka-zoo",
+      "videoId": "2S7H_oVL2mY",
+      "title": "西エリア",
+      "startedAt": "2026-12-12T12:41:54Z"
     },
     {
       "channelSlug": "kiryugaoka-zoo",
@@ -28,9 +34,9 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "vtZQMHiaPx8",
+      "videoId": "z9EPsaHCCKk",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-12T00:44:27Z"
+      "startedAt": "2026-12-12T09:02:09Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -63,14 +69,7 @@
       "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [
-    {
-      "channelSlug": "biopark",
-      "videoId": "unRrlwtnKBU",
-      "title": "PAWの動物たちにピーマンをあげたら食いつきがすごすぎた🫑",
-      "scheduledAt": "2026-12-12T10:00:00Z"
-    }
-  ],
+  "upcoming": [],
   "latestVideos": [
     {
       "channelSlug": "biopark",
@@ -78,7 +77,31 @@
       "facilitySlug": "nagasaki-biopark",
       "videoId": "LfKhsnb3Lw4",
       "title": "ミーアキャットの展示場作るよ～う　Part19.5",
-      "published": "2026-12-12T08:13:46+00:00"
+      "published": "2026-12-12T20:41:49+00:00"
+    },
+    {
+      "channelSlug": "ikeda-zoo",
+      "channelName": "池田動物園【公式】",
+      "facilitySlug": "ikeda-zoo",
+      "videoId": "zJznLye96mI",
+      "title": "爆食コールダック🪿 #池田動物園 #岡山 #コールダック",
+      "published": "2026-12-12T11:00:17+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "eJGEaRB0oAU",
+      "title": "They Found the Snack in My Pocket 🌿",
+      "published": "2026-12-12T10:25:15+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "unRrlwtnKBU",
+      "title": "PAWの動物たちにピーマンをあげたら食いつきがすごすぎた🫑",
+      "published": "2026-12-12T10:00:07+00:00"
     },
     {
       "channelSlug": "kusatsu-nettaiken",
@@ -87,22 +110,6 @@
       "videoId": "58NDh4rrS6M",
       "title": "土管から覗くおちょぼ口😙ドルフィンモルミルスという古代魚で、芸なども覚えれるくらい頭のいい種類なんです🐟#動物園 #魚 #モルミルス #zoo #fish",
       "published": "2026-12-12T08:09:44+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "QJXwQmsUBjw",
-      "title": "ミーアキャットの展示場つくるよ～　Part19",
-      "published": "2026-12-12T07:40:28+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "unRrlwtnKBU",
-      "title": "PAWの動物たちにピーマンをあげたら食いつきがすごすぎた🫑",
-      "published": "2026-12-12T01:06:22+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
@@ -153,20 +160,20 @@
       "published": "2026-12-10T11:35:15+00:00"
     },
     {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "4AntHuHKPVM",
+      "title": "全力お祝いエジプー🦆🎂【ライブハイライト】",
+      "published": "2026-12-10T10:00:27+00:00"
+    },
+    {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
       "facilitySlug": "kusatsu-nettaiken",
       "videoId": "IhvPX65NHUk",
       "title": "飼育員特製フードを沢山食べてくれるコモンおばあちゃん♪#shorts #コモンマーモセット #猿",
       "published": "2026-12-10T08:10:11+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "gyBywzS8s_c",
-      "title": "A Little Love Underwater ❤️ | 水中的小小浪漫",
-      "published": "2026-12-08T11:30:19+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
@@ -215,14 +222,6 @@
       "videoId": "Z2YeuFZK__Q",
       "title": "コソコソ餌をもらうラマ",
       "published": "2026-11-28T03:00:04+00:00"
-    },
-    {
-      "channelSlug": "ikeda-zoo",
-      "channelName": "池田動物園【公式】",
-      "facilitySlug": "ikeda-zoo",
-      "videoId": "rKbAEtYm2E0",
-      "title": "男前チンパンジー✨ #池田動物園 #岡山 #チンパンジー #トム君",
-      "published": "2026-11-23T11:00:25+00:00"
     },
     {
       "channelSlug": "uminonakamichi-doubutsu-no-mori",
