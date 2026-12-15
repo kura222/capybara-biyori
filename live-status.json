@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:07:03.346Z",
+  "updatedAt": "2026-12-15T16:55:03.817Z",
   "degraded": false,
   "live": [
     {
@@ -34,9 +34,9 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "ihwn7c5yg7s",
+      "videoId": "v5PHsOSEhvs",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-14T10:37:55Z"
+      "startedAt": "2026-12-15T09:50:47Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -75,8 +75,47 @@
       "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "channelSlug": "biopark",
+      "videoId": "4Gex6G3tAX0",
+      "title": "秋の味覚「柿」をめぐってビーバーたちの仁義なき争奪戦",
+      "scheduledAt": "2026-12-16T10:00:00Z"
+    }
+  ],
   "latestVideos": [
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "sCZU9mNVdRI",
+      "title": "I Tried to Teach a Baby Capybara to Shake Hands 😂",
+      "published": "2026-12-15T11:20:05+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "7Qyj3l1JHv4",
+      "title": "ポカポカなカピバラ露天風呂♨️",
+      "published": "2026-12-15T09:30:06+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "mApFlpTdXFo",
+      "title": "家からはみ出しているけど・・・。#shorts #小動物 #かわいい",
+      "published": "2026-12-15T08:13:46+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "4Gex6G3tAX0",
+      "title": "秋の味覚「柿」をめぐってビーバーたちの仁義なき争奪戦",
+      "published": "2026-12-15T08:00:17+00:00"
+    },
     {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
@@ -156,38 +195,6 @@
       "videoId": "zJznLye96mI",
       "title": "爆食コールダック🪿 #池田動物園 #岡山 #コールダック",
       "published": "2026-12-12T11:00:17+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "eJGEaRB0oAU",
-      "title": "They Found the Snack in My Pocket 🌿",
-      "published": "2026-12-12T10:25:15+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "unRrlwtnKBU",
-      "title": "PAWの動物たちにピーマンをあげたら食いつきがすごすぎた🫑",
-      "published": "2026-12-12T10:00:07+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "58NDh4rrS6M",
-      "title": "土管から覗くおちょぼ口😙ドルフィンモルミルスという古代魚で、芸なども覚えれるくらい頭のいい種類なんです🐟#動物園 #魚 #モルミルス #zoo #fish",
-      "published": "2026-12-12T08:09:44+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "Sei04l974ZA",
-      "title": "本物の警察と偽物の違い👮【ライブハイライト】",
-      "published": "2026-12-11T10:00:27+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
