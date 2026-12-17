@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:38:29.513Z",
+  "updatedAt": "2026-12-17T00:43:29.292Z",
   "degraded": false,
   "live": [
     {
@@ -75,7 +75,14 @@
       "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "channelSlug": "roger-williams-zoo",
+      "videoId": "GDkQX5b-6-Q",
+      "title": "Roger Williams Park Zoo Bird Feeder Live Stream",
+      "scheduledAt": null
+    }
+  ],
   "latestVideos": [
     {
       "channelSlug": "biopark",
