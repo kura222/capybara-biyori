@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:38:21.192Z",
+  "updatedAt": "2026-12-19T13:50:12.516Z",
   "degraded": false,
   "live": [
     {
@@ -13,10 +13,173 @@
       "videoId": "Fr7dCV4fGIo",
       "title": "Bite Latvija - Kapibaras 2",
       "startedAt": "2025-11-05T14:22:02Z"
+    },
+    {
+      "channelSlug": "kiryugaoka-zoo",
+      "videoId": "PhfWzO98a20",
+      "title": "東エリア スポット",
+      "startedAt": "2026-12-12T12:41:55Z"
+    },
+    {
+      "channelSlug": "kiryugaoka-zoo",
+      "videoId": "2S7H_oVL2mY",
+      "title": "西エリア",
+      "startedAt": "2026-12-12T12:41:54Z"
+    },
+    {
+      "channelSlug": "kiryugaoka-zoo",
+      "videoId": "t57gEiPO5LY",
+      "title": "東エリア ワイド",
+      "startedAt": "2026-08-19T00:41:35Z"
+    },
+    {
+      "channelSlug": "adventure-world",
+      "videoId": "7wvEF7T_aWI",
+      "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
+      "startedAt": "2026-12-19T09:26:51Z"
+    },
+    {
+      "channelSlug": "kumamoto-city-zoo-livecam",
+      "videoId": "HwX9gI-t8Rs",
+      "title": "【熊本市動植物園】アフリカゾウ | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Elephant)",
+      "startedAt": "2026-12-14T00:58:57Z"
+    },
+    {
+      "channelSlug": "kumamoto-city-zoo-livecam",
+      "videoId": "EeU_fG7pmX4",
+      "title": "【熊本市動植物園】マサイキリン | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Giraffe)",
+      "startedAt": "2025-11-04T09:28:46Z"
+    },
+    {
+      "channelSlug": "budapest-zoo",
+      "videoId": "wkfL5Dua6gc",
+      "title": "Állatkert Budapest szívében - Szavanna kifutó ÉLŐ",
+      "startedAt": "2026-10-16T20:50:18Z"
+    },
+    {
+      "channelSlug": "budapest-zoo",
+      "videoId": "ZXwT563tbf4",
+      "title": "Állatkert Budapest szívében - Fóka medence ÉLŐ",
+      "startedAt": "2026-10-16T19:22:32Z"
+    },
+    {
+      "channelSlug": "budapest-zoo",
+      "videoId": "i3kmj2b8zkA",
+      "title": "Állatkert Budapest szívében - Elefánt kifutó ÉLŐ",
+      "startedAt": "2026-05-21T12:16:41Z"
+    },
+    {
+      "channelSlug": "budapest-zoo",
+      "videoId": "bo6yE8iIpNE",
+      "title": "Állatkert Budapest szívében - Cápasuli ÉLŐ",
+      "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "channelSlug": "roger-williams-zoo",
+      "videoId": "GDkQX5b-6-Q",
+      "title": "Roger Williams Park Zoo Bird Feeder Live Stream",
+      "scheduledAt": null
+    }
+  ],
   "latestVideos": [
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "CsJwCymXfXY",
+      "title": "Capybara ASMR 🔊🌿 水豚吃播",
+      "published": "2026-12-19T11:50:33+00:00"
+    },
+    {
+      "channelSlug": "ikeda-zoo",
+      "channelName": "池田動物園【公式】",
+      "facilitySlug": "ikeda-zoo",
+      "videoId": "ijfVcXwFPDs",
+      "title": "分かりづらいけど柔軟性が高いのが見えるかな？",
+      "published": "2026-12-19T11:00:20+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "dDVla4r2OWk",
+      "title": "せつことワンちゃんたちの最後の散歩の様子をお届けします。",
+      "published": "2026-12-19T10:00:07+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "Isv55jkYmqw",
+      "title": "元気いっぱいなコモンおばあちゃん♪虫1匹を食べきるまでの様子をノーカットで！！",
+      "published": "2026-12-19T07:27:32+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "W5BocjAVhl4",
+      "title": "A Peaceful Day with Capybaras 🌿 | Everyday Capybara Life",
+      "published": "2026-12-18T13:30:12+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "_5g83r2kxjY",
+      "title": "暖冬でまだまだ元気いっぱいなハクビシンのハクちゃん♫#shorts #ハクビシン #動物園",
+      "published": "2026-12-18T06:15:50+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "YgJ4RNqgAzI",
+      "title": "カラフルなお食事を楽しむくるみおばあちゃん♪#shorts #猿 #動物園",
+      "published": "2026-12-18T03:55:22+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "8T7mAvUqBDk",
+      "title": "He Just Wanted a Kiss 😂🐾",
+      "published": "2026-12-17T13:40:09+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "_W-frDhr4Iw",
+      "title": "シャインマスカットを片手にバナナを欲しがるヨザルのよっちゃん♫#shorts #猿 #おばあちゃん",
+      "published": "2026-12-17T08:16:10+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "4Gex6G3tAX0",
+      "title": "秋の味覚「柿」をめぐってビーバーたちの仁義なき争奪戦",
+      "published": "2026-12-16T10:00:11+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "sCZU9mNVdRI",
+      "title": "I Tried to Teach a Baby Capybara to Shake Hands 😂",
+      "published": "2026-12-15T11:20:05+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "7Qyj3l1JHv4",
+      "title": "ポカポカなカピバラ露天風呂♨️",
+      "published": "2026-12-15T09:30:06+00:00"
+    },
     {
       "channelSlug": "ikeda-zoo",
       "channelName": "池田動物園【公式】",
@@ -24,6 +187,14 @@
       "videoId": "eASHPYs1BII",
       "title": "マロン君のお食事🌿 #池田動物園 #岡山 #ロバ #マロン",
       "published": "2026-12-13T11:00:26+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "v-8G7sri25s",
+      "title": "カピバラのクリスマスと露天風呂",
+      "published": "2026-12-13T06:40:26+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
@@ -50,12 +221,100 @@
       "published": "2026-12-05T00:00:08+00:00"
     },
     {
-      "channelSlug": "ikeda-zoo",
-      "channelName": "池田動物園【公式】",
-      "facilitySlug": "ikeda-zoo",
-      "videoId": "llS8iBRL2XI",
-      "title": "プールに水が溜まるのが待ちきれません🤣 #池田動物園 #岡山 #マゼランペンギン",
-      "published": "2026-11-29T11:00:28+00:00"
+      "channelSlug": "utsunomiya-zoo",
+      "channelName": "宇都宮動物園",
+      "facilitySlug": "utsunomiya-zoo",
+      "videoId": "Rm2Mu2Z-AyI",
+      "title": "【ヨーロッパオオヤマネコ＆ねこ園長さんた】耳の房毛はセンサー？クリスマスに来た猫が園長になるまで｜宇都宮動物園",
+      "published": "2026-12-01T15:01:13+00:00"
+    },
+    {
+      "channelSlug": "uminonakamichi-doubutsu-no-mori",
+      "channelName": "海の中道「動物の森」",
+      "facilitySlug": "uminonakamichi-park",
+      "videoId": "Z2YeuFZK__Q",
+      "title": "コソコソ餌をもらうラマ",
+      "published": "2026-11-28T03:00:04+00:00"
+    },
+    {
+      "channelSlug": "uminonakamichi-doubutsu-no-mori",
+      "channelName": "海の中道「動物の森」",
+      "facilitySlug": "uminonakamichi-park",
+      "videoId": "5O7VZQ5ZAq4",
+      "title": "カピバラの行列",
+      "published": "2026-11-21T03:00:12+00:00"
+    },
+    {
+      "channelSlug": "shabotengroup",
+      "channelName": "伊豆シャボテン公園グループ",
+      "facilitySlug": "izu-shaboten",
+      "videoId": "qJNblDwU7bc",
+      "title": "伊豆シャボテン動物公園公式チャンネル がライブ配信中！",
+      "published": "2026-11-15T19:19:47+00:00"
+    },
+    {
+      "channelSlug": "uminonakamichi-doubutsu-no-mori",
+      "channelName": "海の中道「動物の森」",
+      "facilitySlug": "uminonakamichi-park",
+      "videoId": "mOKP6dwuACQ",
+      "title": "ポニーのおじいちゃん帰宅の様子",
+      "published": "2026-11-14T03:00:13+00:00"
+    },
+    {
+      "channelSlug": "uminonakamichi-doubutsu-no-mori",
+      "channelName": "海の中道「動物の森」",
+      "facilitySlug": "uminonakamichi-park",
+      "videoId": "Hzvp5KjidHE",
+      "title": "セロリLOVEなクモザル",
+      "published": "2026-11-07T03:00:22+00:00"
+    },
+    {
+      "channelSlug": "utsunomiya-zoo",
+      "channelName": "宇都宮動物園",
+      "facilitySlug": "utsunomiya-zoo",
+      "videoId": "JXWLasMvgBI",
+      "title": "【マーコール特集】ドリルみたいな角はなぜねじれる？岩山をスイスイ登る足のひみつ｜宇都宮動物園",
+      "published": "2026-10-31T14:00:11+00:00"
+    },
+    {
+      "channelSlug": "utsunomiya-zoo",
+      "channelName": "宇都宮動物園",
+      "facilitySlug": "utsunomiya-zoo",
+      "videoId": "vB5kSfq7NWY",
+      "title": "馬は耳で気持ちを伝える！？ミニチュアホース・ポニー・ウサギのひみつ｜宇都宮動物園",
+      "published": "2026-09-30T15:00:08+00:00"
+    },
+    {
+      "channelSlug": "shabotengroup",
+      "channelName": "伊豆シャボテン公園グループ",
+      "facilitySlug": "izu-shaboten",
+      "videoId": "saxgsxWTQS4",
+      "title": "疲れているあなたに、30秒の癒しをおすそ分け🍃",
+      "published": "2026-09-30T11:30:12+00:00"
+    },
+    {
+      "channelSlug": "shabotengroup",
+      "channelName": "伊豆シャボテン公園グループ",
+      "facilitySlug": "izu-shaboten",
+      "videoId": "DtNv-3xtNk8",
+      "title": "飼育員が作るごはん【ワオキツネザル編】🐒",
+      "published": "2026-09-29T12:30:38+00:00"
+    },
+    {
+      "channelSlug": "shabotengroup",
+      "channelName": "伊豆シャボテン公園グループ",
+      "facilitySlug": "izu-shaboten",
+      "videoId": "tx6njawhcDg",
+      "title": "飼育員がチャレンジ💪お絵描き伝言ゲーム🎨",
+      "published": "2026-09-29T10:30:01+00:00"
+    },
+    {
+      "channelSlug": "utsunomiya-zoo",
+      "channelName": "宇都宮動物園",
+      "facilitySlug": "utsunomiya-zoo",
+      "videoId": "O49LEq7jYnk",
+      "title": "【フラミンゴ特集】なぜピンク？なぜ片足？宇都宮動物園のフラミンゴに密着！",
+      "published": "2026-09-22T04:52:45+00:00"
     },
     {
       "channelSlug": "saitama-childrens-zoo",
