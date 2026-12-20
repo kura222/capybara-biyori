@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:16:10.393Z",
+  "updatedAt": "2026-12-20T20:13:29.454Z",
   "degraded": false,
   "live": [
     {
@@ -93,6 +93,14 @@
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
       "facilitySlug": null,
+      "videoId": "ye9eXsMFBOM",
+      "title": "Capybaras in Taiwan 🌿 台灣水豚直播",
+      "published": "2026-12-20T20:03:54+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
       "videoId": "Pirppz0LNMk",
       "title": "Green Rain for Two 🌿 水豚的綠色雨",
       "published": "2026-12-20T12:10:05+00:00"
@@ -112,14 +120,6 @@
       "videoId": "xDxXxXG7Jjw",
       "title": "身も心も温まるイグアナのレンジくん♫#shorts #イグアナ #動物園",
       "published": "2026-12-20T08:25:22+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "ye9eXsMFBOM",
-      "title": "Capybaras in Taiwan 🌿 台灣水豚直播",
-      "published": "2026-12-20T06:48:43+00:00"
     },
     {
       "channelSlug": "biopark",
