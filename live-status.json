@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:03:39.695Z",
+  "updatedAt": "2026-12-20T16:16:10.393Z",
   "degraded": false,
   "live": [
     {
@@ -51,10 +51,16 @@
       "startedAt": "2025-11-04T09:28:46Z"
     },
     {
-      "channelSlug": "capybara-taiwan",
-      "videoId": "ye9eXsMFBOM",
-      "title": "Capybaras in Taiwan 🌿 台灣水豚直播",
-      "startedAt": "2026-12-20T06:52:47Z"
+      "channelSlug": "roger-williams-zoo",
+      "videoId": "j8HbnugXOCM",
+      "title": "Capybara Underwater Livestream Cam 2",
+      "startedAt": "2026-12-20T12:16:07Z"
+    },
+    {
+      "channelSlug": "roger-williams-zoo",
+      "videoId": "Aupo8gppVc0",
+      "title": "Capybara Underwater Livestream Cam 1",
+      "startedAt": "2026-12-20T12:15:26Z"
     },
     {
       "channelSlug": "budapest-zoo",
@@ -81,15 +87,24 @@
       "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [
-    {
-      "channelSlug": "roger-williams-zoo",
-      "videoId": "GDkQX5b-6-Q",
-      "title": "Roger Williams Park Zoo Bird Feeder Live Stream",
-      "scheduledAt": null
-    }
-  ],
+  "upcoming": [],
   "latestVideos": [
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "Pirppz0LNMk",
+      "title": "Green Rain for Two 🌿 水豚的綠色雨",
+      "published": "2026-12-20T12:10:05+00:00"
+    },
+    {
+      "channelSlug": "ikeda-zoo",
+      "channelName": "池田動物園【公式】",
+      "facilitySlug": "ikeda-zoo",
+      "videoId": "vl36IXLq_ZY",
+      "title": "ベニコンゴウインコの給水💧 #池田動物園 #岡山 #ベニコンゴウインコ #ベイちゃん",
+      "published": "2026-12-20T11:00:33+00:00"
+    },
     {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
@@ -171,14 +186,6 @@
       "published": "2026-12-18T13:30:12+00:00"
     },
     {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "8T7mAvUqBDk",
-      "title": "He Just Wanted a Kiss 😂🐾",
-      "published": "2026-12-17T13:40:09+00:00"
-    },
-    {
       "channelSlug": "biopark",
       "channelName": "長崎バイオパーク公式",
       "facilitySlug": "nagasaki-biopark",
@@ -209,14 +216,6 @@
       "videoId": "zJznLye96mI",
       "title": "爆食コールダック🪿 #池田動物園 #岡山 #コールダック",
       "published": "2026-12-12T11:00:17+00:00"
-    },
-    {
-      "channelSlug": "ikeda-zoo",
-      "channelName": "池田動物園【公式】",
-      "facilitySlug": "ikeda-zoo",
-      "videoId": "dTWFZjpQd4c",
-      "title": "ベニイロフラミンゴの一コマ #池田動物園 #岡山 #ベニイロフラミンゴ",
-      "published": "2026-12-06T11:00:22+00:00"
     },
     {
       "channelSlug": "saitama-childrens-zoo",
