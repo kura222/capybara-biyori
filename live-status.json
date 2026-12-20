@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:33:49.074Z",
+  "updatedAt": "2026-12-20T00:27:04.893Z",
   "degraded": false,
   "live": [
     {
@@ -85,6 +85,14 @@
   ],
   "latestVideos": [
     {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "LehBeZyt2x8",
+      "title": "ミルワームを食べるまだまだ元気なコモンおばあちゃん♪#shorts #猿 #おばあちゃん",
+      "published": "2026-12-19T22:42:39+00:00"
+    },
+    {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
       "facilitySlug": null,
@@ -147,14 +155,6 @@
       "videoId": "8T7mAvUqBDk",
       "title": "He Just Wanted a Kiss 😂🐾",
       "published": "2026-12-17T13:40:09+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "_W-frDhr4Iw",
-      "title": "シャインマスカットを片手にバナナを欲しがるヨザルのよっちゃん♫#shorts #猿 #おばあちゃん",
-      "published": "2026-12-17T08:16:10+00:00"
     },
     {
       "channelSlug": "biopark",
