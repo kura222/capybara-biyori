@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:31:03.999Z",
+  "updatedAt": "2026-12-21T20:46:38.021Z",
   "degraded": false,
   "live": [
     {
@@ -90,20 +90,28 @@
   "upcoming": [],
   "latestVideos": [
     {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "bU0dhN2_Mso",
+      "title": "Calm Capybara Day in Kenting 🌿墾丁水豚日常",
+      "published": "2026-12-21T19:36:18+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "e0i8OmDBvMw",
+      "title": "Lunch With My Friend 🌿 和水豚一起吃午餐",
+      "published": "2026-12-21T11:55:06+00:00"
+    },
+    {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
       "facilitySlug": "kusatsu-nettaiken",
       "videoId": "xQ9TtPKMDS8",
       "title": "開園当初からいるチリーフラミンゴ🦩これぞ、最古参による貫禄あるキメ顔ですね👀#動物園 #フラミンゴ #長寿 #flamingo #zoo",
       "published": "2026-12-21T08:04:20+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "bU0dhN2_Mso",
-      "title": "Calm Capybara Day in Kenting 🌿墾丁水豚日常",
-      "published": "2026-12-21T06:30:05+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
@@ -160,14 +168,6 @@
       "videoId": "LehBeZyt2x8",
       "title": "ミルワームを食べるまだまだ元気なコモンおばあちゃん♪#shorts #猿 #おばあちゃん",
       "published": "2026-12-19T22:42:39+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "CsJwCymXfXY",
-      "title": "Capybara ASMR 🔊🌿 水豚吃播",
-      "published": "2026-12-19T11:50:33+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
