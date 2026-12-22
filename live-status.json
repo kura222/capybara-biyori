@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:32:05.245Z",
+  "updatedAt": "2026-12-22T09:49:28.854Z",
   "degraded": false,
   "live": [
     {
@@ -90,6 +90,38 @@
   "upcoming": [],
   "latestVideos": [
     {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "L1TVG4lRrRw",
+      "title": "先日の大雪の中でも逞しく活動するニホンザル親子♪#shorts #ニホンザル #猿",
+      "published": "2026-12-22T07:58:40+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "VLQPsOkhEEY",
+      "title": "LIVE】PAWのワンちゃんたちの休憩時間にまったり配信",
+      "published": "2026-12-22T05:51:43+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "XtVc2SOYZgM",
+      "title": "Lunch Break With Capybaras 🌿午休水豚直播",
+      "published": "2026-12-22T05:02:37+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "MFx0KZl75sI",
+      "title": "たぶん動画です　#capybara #カピバラ",
+      "published": "2026-12-22T03:00:25+00:00"
+    },
+    {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
       "facilitySlug": null,
@@ -120,14 +152,6 @@
       "videoId": "ye9eXsMFBOM",
       "title": "Capybaras in Taiwan 🌿 台灣水豚直播",
       "published": "2026-12-20T20:03:54+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "Pirppz0LNMk",
-      "title": "Green Rain for Two 🌿 水豚的綠色雨",
-      "published": "2026-12-20T12:10:05+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
@@ -162,14 +186,6 @@
       "published": "2026-12-20T03:47:08+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "LehBeZyt2x8",
-      "title": "ミルワームを食べるまだまだ元気なコモンおばあちゃん♪#shorts #猿 #おばあちゃん",
-      "published": "2026-12-19T22:42:39+00:00"
-    },
-    {
       "channelSlug": "ikeda-zoo",
       "channelName": "池田動物園【公式】",
       "facilitySlug": "ikeda-zoo",
@@ -184,22 +200,6 @@
       "videoId": "dDVla4r2OWk",
       "title": "せつことワンちゃんたちの最後の散歩の様子をお届けします。",
       "published": "2026-12-19T10:00:07+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "4Gex6G3tAX0",
-      "title": "秋の味覚「柿」をめぐってビーバーたちの仁義なき争奪戦",
-      "published": "2026-12-16T10:00:11+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "7Qyj3l1JHv4",
-      "title": "ポカポカなカピバラ露天風呂♨️",
-      "published": "2026-12-15T09:30:06+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
