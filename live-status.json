@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:49:24.302Z",
+  "updatedAt": "2026-12-25T02:09:07.436Z",
   "degraded": false,
   "live": [
     {
@@ -15,216 +15,14 @@
       "startedAt": "2025-11-05T14:22:02Z"
     },
     {
-      "channelSlug": "kiryugaoka-zoo",
-      "videoId": "PhfWzO98a20",
-      "title": "東エリア スポット",
-      "startedAt": "2026-12-12T12:41:55Z"
-    },
-    {
-      "channelSlug": "kiryugaoka-zoo",
-      "videoId": "2S7H_oVL2mY",
-      "title": "西エリア",
-      "startedAt": "2026-12-12T12:41:54Z"
-    },
-    {
-      "channelSlug": "kiryugaoka-zoo",
-      "videoId": "t57gEiPO5LY",
-      "title": "東エリア ワイド",
-      "startedAt": "2026-08-19T00:41:35Z"
-    },
-    {
       "channelSlug": "adventure-world",
-      "videoId": "RU89VSM9yRM",
+      "videoId": "v51rz2Fx8uw",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-24T09:19:01Z"
-    },
-    {
-      "channelSlug": "kumamoto-city-zoo-livecam",
-      "videoId": "HwX9gI-t8Rs",
-      "title": "【熊本市動植物園】アフリカゾウ | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Elephant)",
-      "startedAt": "2026-12-14T00:58:57Z"
-    },
-    {
-      "channelSlug": "kumamoto-city-zoo-livecam",
-      "videoId": "EeU_fG7pmX4",
-      "title": "【熊本市動植物園】マサイキリン | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Giraffe)",
-      "startedAt": "2025-11-04T09:28:46Z"
-    },
-    {
-      "channelSlug": "roger-williams-zoo",
-      "videoId": "S-Mm6EHI4Ms",
-      "title": "Capybara Underwater Livestream Cam 2",
-      "startedAt": "2026-12-24T13:56:38Z"
-    },
-    {
-      "channelSlug": "roger-williams-zoo",
-      "videoId": "Qe5cGPyzjnA",
-      "title": "Capybara Underwater Livestream Cam 1",
-      "startedAt": "2026-12-24T13:56:10Z"
-    },
-    {
-      "channelSlug": "budapest-zoo",
-      "videoId": "wkfL5Dua6gc",
-      "title": "Állatkert Budapest szívében - Szavanna kifutó ÉLŐ",
-      "startedAt": "2026-10-16T20:50:18Z"
-    },
-    {
-      "channelSlug": "budapest-zoo",
-      "videoId": "ZXwT563tbf4",
-      "title": "Állatkert Budapest szívében - Fóka medence ÉLŐ",
-      "startedAt": "2026-10-16T19:22:32Z"
-    },
-    {
-      "channelSlug": "budapest-zoo",
-      "videoId": "i3kmj2b8zkA",
-      "title": "Állatkert Budapest szívében - Elefánt kifutó ÉLŐ",
-      "startedAt": "2026-05-21T12:16:41Z"
-    },
-    {
-      "channelSlug": "budapest-zoo",
-      "videoId": "bo6yE8iIpNE",
-      "title": "Állatkert Budapest szívében - Cápasuli ÉLŐ",
-      "startedAt": "2023-05-18T11:24:48Z"
+      "startedAt": "2026-12-25T00:48:43Z"
     }
   ],
   "upcoming": [],
   "latestVideos": [
-    {
-      "channelSlug": "ikeda-zoo",
-      "channelName": "池田動物園【公式】",
-      "facilitySlug": "ikeda-zoo",
-      "videoId": "LvxFOEwpE5A",
-      "title": "しずくちゃんほりほり #池田動物園 #岡山 #レッサーパンダ #しずく",
-      "published": "2026-12-24T11:00:38+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "12ecc8XGUkg",
-      "title": "ガジガジガジ…",
-      "published": "2026-12-24T09:00:20+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "teKU0Yi4kYs",
-      "title": "人工哺育で育ったクロクマハムスター♪無事に大きくなりました！#shorts #ハムスター #hamster",
-      "published": "2026-12-24T08:09:52+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "OgFO5eS74-I",
-      "title": "果汁だけを摂取する贅沢コモンおばあちゃん♪#shorts #猿 #おばあちゃん",
-      "published": "2026-12-24T03:31:30+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "40c5kBHDbF8",
-      "title": "Jing yuan leisure farm",
-      "published": "2026-12-23T19:19:37+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "0DiMz8syNRw",
-      "title": "Two Brothers, One Snack Break 😂🌿 兩兄弟的點心時間",
-      "published": "2026-12-23T10:20:14+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "YOMh3JeXrUQ",
-      "title": "バイオパークに謎の生き物がやってきた！",
-      "published": "2026-12-23T10:00:11+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "iWkiW2rOcOI",
-      "title": "鹿の骨を堪能する秋田犬の宗春くん♪#shorts #秋田犬 #動物園",
-      "published": "2026-12-23T08:20:44+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "zNpae9u8vqk",
-      "title": "動物へのクリスマスプレゼントは鹿の肉！？地元猟師さんから頂いた鹿肉を初めて与えてみたら・・・。",
-      "published": "2026-12-23T08:12:59+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "yuqfzKiqo78",
-      "title": "POV: The Dentist Is In😂🦷 水豚牙醫來了",
-      "published": "2026-12-22T12:00:23+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "VLQPsOkhEEY",
-      "title": "LIVE】PAWのワンちゃんたちの休憩時間にまったり配信",
-      "published": "2026-12-22T05:51:43+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "XtVc2SOYZgM",
-      "title": "Lunch Break With Capybaras 🌿午休水豚直播",
-      "published": "2026-12-22T05:02:37+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "MFx0KZl75sI",
-      "title": "たぶん動画です　#capybara #カピバラ",
-      "published": "2026-12-22T03:00:25+00:00"
-    },
-    {
-      "channelSlug": "ikeda-zoo",
-      "channelName": "池田動物園【公式】",
-      "facilitySlug": "ikeda-zoo",
-      "videoId": "vl36IXLq_ZY",
-      "title": "ベニコンゴウインコの給水💧 #池田動物園 #岡山 #ベニコンゴウインコ #ベイちゃん",
-      "published": "2026-12-20T11:00:33+00:00"
-    },
-    {
-      "channelSlug": "ikeda-zoo",
-      "channelName": "池田動物園【公式】",
-      "facilitySlug": "ikeda-zoo",
-      "videoId": "ijfVcXwFPDs",
-      "title": "分かりづらいけど柔軟性が高いのが見えるかな？",
-      "published": "2026-12-19T11:00:20+00:00"
-    },
-    {
-      "channelSlug": "ikeda-zoo",
-      "channelName": "池田動物園【公式】",
-      "facilitySlug": "ikeda-zoo",
-      "videoId": "eASHPYs1BII",
-      "title": "マロン君のお食事🌿 #池田動物園 #岡山 #ロバ #マロン",
-      "published": "2026-12-13T11:00:26+00:00"
-    },
-    {
-      "channelSlug": "saitama-childrens-zoo",
-      "channelName": "埼玉県こども動物自然公園",
-      "facilitySlug": "saitama-childrens-zoo",
-      "videoId": "DTVssPbuzJo",
-      "title": "コアラ・オオカンガルー来園40周年おめでとうございます！～金沢動物園へのお便り～",
-      "published": "2026-12-05T00:00:08+00:00"
-    },
     {
       "channelSlug": "utsunomiya-zoo",
       "channelName": "宇都宮動物園",
@@ -234,44 +32,12 @@
       "published": "2026-12-01T15:01:13+00:00"
     },
     {
-      "channelSlug": "uminonakamichi-doubutsu-no-mori",
-      "channelName": "海の中道「動物の森」",
-      "facilitySlug": "uminonakamichi-park",
-      "videoId": "Z2YeuFZK__Q",
-      "title": "コソコソ餌をもらうラマ",
-      "published": "2026-11-28T03:00:04+00:00"
-    },
-    {
-      "channelSlug": "uminonakamichi-doubutsu-no-mori",
-      "channelName": "海の中道「動物の森」",
-      "facilitySlug": "uminonakamichi-park",
-      "videoId": "5O7VZQ5ZAq4",
-      "title": "カピバラの行列",
-      "published": "2026-11-21T03:00:12+00:00"
-    },
-    {
       "channelSlug": "shabotengroup",
       "channelName": "伊豆シャボテン公園グループ",
       "facilitySlug": "izu-shaboten",
       "videoId": "qJNblDwU7bc",
       "title": "伊豆シャボテン動物公園公式チャンネル がライブ配信中！",
       "published": "2026-11-15T19:19:47+00:00"
-    },
-    {
-      "channelSlug": "uminonakamichi-doubutsu-no-mori",
-      "channelName": "海の中道「動物の森」",
-      "facilitySlug": "uminonakamichi-park",
-      "videoId": "mOKP6dwuACQ",
-      "title": "ポニーのおじいちゃん帰宅の様子",
-      "published": "2026-11-14T03:00:13+00:00"
-    },
-    {
-      "channelSlug": "uminonakamichi-doubutsu-no-mori",
-      "channelName": "海の中道「動物の森」",
-      "facilitySlug": "uminonakamichi-park",
-      "videoId": "Hzvp5KjidHE",
-      "title": "セロリLOVEなクモザル",
-      "published": "2026-11-07T03:00:22+00:00"
     },
     {
       "channelSlug": "utsunomiya-zoo",
@@ -320,30 +86,6 @@
       "videoId": "O49LEq7jYnk",
       "title": "【フラミンゴ特集】なぜピンク？なぜ片足？宇都宮動物園のフラミンゴに密着！",
       "published": "2026-09-22T04:52:45+00:00"
-    },
-    {
-      "channelSlug": "saitama-childrens-zoo",
-      "channelName": "埼玉県こども動物自然公園",
-      "facilitySlug": "saitama-childrens-zoo",
-      "videoId": "Iue4MURcLmE",
-      "title": "【ASMR】アルダブラゾウガメ、きゅうりを食べる",
-      "published": "2026-07-09T10:00:02+00:00"
-    },
-    {
-      "channelSlug": "saitama-childrens-zoo",
-      "channelName": "埼玉県こども動物自然公園",
-      "facilitySlug": "saitama-childrens-zoo",
-      "videoId": "5mjgMPaFlac",
-      "title": "【ASMR】ケヅメリクガメ、ゴーヤを食べる",
-      "published": "2026-07-07T10:00:36+00:00"
-    },
-    {
-      "channelSlug": "saitama-childrens-zoo",
-      "channelName": "埼玉県こども動物自然公園",
-      "facilitySlug": "saitama-childrens-zoo",
-      "videoId": "KLEARSKYvxM",
-      "title": "フェルトでつくるハダカデバネズミ",
-      "published": "2026-06-21T04:00:05+00:00"
     }
   ]
 }
