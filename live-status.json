@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:48:36.583Z",
+  "updatedAt": "2026-12-26T02:00:58.087Z",
   "degraded": false,
   "live": [
     {
@@ -15,76 +15,10 @@
       "startedAt": "2025-11-05T14:22:02Z"
     },
     {
-      "channelSlug": "kiryugaoka-zoo",
-      "videoId": "PhfWzO98a20",
-      "title": "東エリア スポット",
-      "startedAt": "2026-12-12T12:41:55Z"
-    },
-    {
-      "channelSlug": "kiryugaoka-zoo",
-      "videoId": "2S7H_oVL2mY",
-      "title": "西エリア",
-      "startedAt": "2026-12-12T12:41:54Z"
-    },
-    {
-      "channelSlug": "kiryugaoka-zoo",
-      "videoId": "t57gEiPO5LY",
-      "title": "東エリア ワイド",
-      "startedAt": "2026-08-19T00:41:35Z"
-    },
-    {
-      "channelSlug": "adventure-world",
-      "videoId": "O6CfkdvGKjY",
-      "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-25T09:48:57Z"
-    },
-    {
-      "channelSlug": "kumamoto-city-zoo-livecam",
-      "videoId": "HwX9gI-t8Rs",
-      "title": "【熊本市動植物園】アフリカゾウ | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Elephant)",
-      "startedAt": "2026-12-14T00:58:57Z"
-    },
-    {
-      "channelSlug": "kumamoto-city-zoo-livecam",
-      "videoId": "EeU_fG7pmX4",
-      "title": "【熊本市動植物園】マサイキリン | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Giraffe)",
-      "startedAt": "2025-11-04T09:28:46Z"
-    },
-    {
-      "channelSlug": "roger-williams-zoo",
-      "videoId": "lKC09LF0pSg",
-      "title": "Capybara Underwater Livestream Cam 1",
-      "startedAt": "2026-12-25T12:01:59Z"
-    },
-    {
-      "channelSlug": "roger-williams-zoo",
-      "videoId": "5oatnNKYfOI",
-      "title": "Capybara Underwater Livestream Cam 2",
-      "startedAt": "2026-12-25T12:01:44Z"
-    },
-    {
-      "channelSlug": "budapest-zoo",
-      "videoId": "wkfL5Dua6gc",
-      "title": "Állatkert Budapest szívében - Szavanna kifutó ÉLŐ",
-      "startedAt": "2026-10-16T20:50:18Z"
-    },
-    {
-      "channelSlug": "budapest-zoo",
-      "videoId": "ZXwT563tbf4",
-      "title": "Állatkert Budapest szívében - Fóka medence ÉLŐ",
-      "startedAt": "2026-10-16T19:22:32Z"
-    },
-    {
-      "channelSlug": "budapest-zoo",
-      "videoId": "i3kmj2b8zkA",
-      "title": "Állatkert Budapest szívében - Elefánt kifutó ÉLŐ",
-      "startedAt": "2026-05-21T12:16:41Z"
-    },
-    {
-      "channelSlug": "budapest-zoo",
-      "videoId": "bo6yE8iIpNE",
-      "title": "Állatkert Budapest szívében - Cápasuli ÉLŐ",
-      "startedAt": "2023-05-18T11:24:48Z"
+      "channelSlug": "tobu-zookeeper",
+      "videoId": "19wHEo4LR0I",
+      "title": "あかげ365   ドラゴンフルーツ露天風呂【東武動物公園　公式YouTubeチャンネル】",
+      "startedAt": "2026-12-26T01:50:37Z"
     }
   ],
   "upcoming": [],
