@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:42:32.750Z",
+  "updatedAt": "2026-12-27T09:48:18.218Z",
   "degraded": false,
   "live": [
     {
@@ -90,6 +90,38 @@
   "upcoming": [],
   "latestVideos": [
     {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "ZN-tiEmonWs",
+      "title": "2026年12月21日",
+      "published": "2026-12-27T09:00:34+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "7BfKQScCU80",
+      "title": "体調を崩してしまったハクちゃん・・・。#動物園 #ハクビシン #shorts",
+      "published": "2026-12-27T08:20:02+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "i2LpL6U3KM4",
+      "title": "今年の終わりにまた心配なことが・・・。ハクビシンのハクちゃん体調を崩して安静中です。",
+      "published": "2026-12-27T08:04:54+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "sGoFE2zqvAQ",
+      "title": "カピバラの露天風呂capybara bath",
+      "published": "2026-12-27T06:37:00+00:00"
+    },
+    {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
       "facilitySlug": "kusatsu-nettaiken",
@@ -138,14 +170,6 @@
       "published": "2026-12-26T03:37:54+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "XnY2oq1Ev_k",
-      "title": "捨てるより動物達に♫農園さんからいただいた沢山のりんごを美味しく食べるお猿さん達です♪",
-      "published": "2026-12-26T03:30:55+00:00"
-    },
-    {
       "channelSlug": "ikeda-zoo",
       "channelName": "池田動物園【公式】",
       "facilitySlug": "ikeda-zoo",
@@ -170,22 +194,6 @@
       "published": "2026-12-25T09:00:08+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "hbtPFSCFnyg",
-      "title": "熱帯圏に突如サンタクロースが登場！？#shorts #サンタクロース #クリスマス",
-      "published": "2026-12-25T08:39:34+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "2jSHKjy-7EM",
-      "title": "カピバラのクリスマス capybara Xmas",
-      "published": "2026-12-25T06:12:49+00:00"
-    },
-    {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
       "facilitySlug": null,
@@ -200,14 +208,6 @@
       "videoId": "LvxFOEwpE5A",
       "title": "しずくちゃんほりほり #池田動物園 #岡山 #レッサーパンダ #しずく",
       "published": "2026-12-24T11:00:38+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "12ecc8XGUkg",
-      "title": "ガジガジガジ…",
-      "published": "2026-12-24T09:00:20+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
