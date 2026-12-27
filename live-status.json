@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:22:51.648Z",
+  "updatedAt": "2026-12-27T02:42:32.750Z",
   "degraded": false,
   "live": [
     {
@@ -34,9 +34,9 @@
     },
     {
       "channelSlug": "adventure-world",
-      "videoId": "G6Ab7bEHyXM",
+      "videoId": "0Wcx6I-KVSI",
       "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-26T08:58:04Z"
+      "startedAt": "2026-12-27T00:37:41Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -89,6 +89,14 @@
   ],
   "upcoming": [],
   "latestVideos": [
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "AmIlaMIsMT4",
+      "title": "ヨザルのよっちゃんもお気に入りの一作農園さんのりんご♪#shorts #猿 #動物園",
+      "published": "2026-12-27T00:48:03+00:00"
+    },
     {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
@@ -176,14 +184,6 @@
       "videoId": "2jSHKjy-7EM",
       "title": "カピバラのクリスマス capybara Xmas",
       "published": "2026-12-25T06:12:49+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "K7kGKwZBZSU",
-      "title": "コモンおばあちゃんに飼育員特製クリスマスケーキをプレゼント♫#クリスマス #christmas #猿",
-      "published": "2026-12-25T03:22:39+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
