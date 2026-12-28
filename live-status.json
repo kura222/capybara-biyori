@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:27:58.734Z",
+  "updatedAt": "2026-12-28T08:42:20.147Z",
   "degraded": false,
   "live": [
     {
@@ -75,8 +75,31 @@
       "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "channelSlug": "utsunomiya-zoo",
+      "videoId": "nk6ToZQyhqA",
+      "title": "【ヒツジ特集】毛は1頭で約7〜8kg！？もこもこの毛のひみつ｜宇都宮動物園",
+      "scheduledAt": "2026-12-31T14:59:00Z"
+    }
+  ],
   "latestVideos": [
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "3UBHJdi3yfs",
+      "title": "この動物は一体...🤔バナナのような大きなクチバシが特徴のオニオオハシです🍌寝る時はいつもこんな体勢で寝ています💤#動物園 #オニオオハシ #睡眠 #tocotoucan #zoo",
+      "published": "2026-12-28T07:25:14+00:00"
+    },
+    {
+      "channelSlug": "utsunomiya-zoo",
+      "channelName": "宇都宮動物園",
+      "facilitySlug": "utsunomiya-zoo",
+      "videoId": "nk6ToZQyhqA",
+      "title": "【ヒツジ特集】毛は1頭で約7〜8kg！？もこもこの毛のひみつ｜宇都宮動物園",
+      "published": "2026-12-28T06:25:56+00:00"
+    },
     {
       "channelSlug": "ikeda-zoo",
       "channelName": "池田動物園【公式】",
@@ -164,14 +187,6 @@
       "videoId": "C4FsN4Jg4nI",
       "title": "カピバラ温泉",
       "published": "2026-12-26T09:00:19+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "PKLIO2s0spQ",
-      "title": "一緒にりんごを食べるモン吉とモン次です♫#shorts #猿 #ニホンザル",
-      "published": "2026-12-26T03:37:54+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
@@ -308,14 +323,6 @@
       "videoId": "tx6njawhcDg",
       "title": "飼育員がチャレンジ💪お絵描き伝言ゲーム🎨",
       "published": "2026-09-29T10:30:01+00:00"
-    },
-    {
-      "channelSlug": "utsunomiya-zoo",
-      "channelName": "宇都宮動物園",
-      "facilitySlug": "utsunomiya-zoo",
-      "videoId": "O49LEq7jYnk",
-      "title": "【フラミンゴ特集】なぜピンク？なぜ片足？宇都宮動物園のフラミンゴに密着！",
-      "published": "2026-09-22T04:52:45+00:00"
     },
     {
       "channelSlug": "saitama-childrens-zoo",
