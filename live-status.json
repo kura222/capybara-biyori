@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:24:57.216Z",
+  "updatedAt": "2026-12-29T18:12:26.111Z",
   "degraded": false,
   "live": [
     {
@@ -52,15 +52,15 @@
     },
     {
       "channelSlug": "roger-williams-zoo",
-      "videoId": "HkKoDjrDMNw",
-      "title": "Capybara Underwater Livestream Cam 2",
-      "startedAt": "2026-12-28T12:57:33Z"
+      "videoId": "O8YdsQKmCyw",
+      "title": "Capybara Underwater Livestream Cam 1",
+      "startedAt": "2026-12-29T11:32:34Z"
     },
     {
       "channelSlug": "roger-williams-zoo",
-      "videoId": "5S6Aio1rRUo",
-      "title": "Capybara Underwater Livestream Cam 1",
-      "startedAt": "2026-12-28T12:56:57Z"
+      "videoId": "3WUw0CSqiJU",
+      "title": "Capybara Underwater Livestream Cam 2",
+      "startedAt": "2026-12-29T11:32:09Z"
     },
     {
       "channelSlug": "budapest-zoo",
@@ -97,6 +97,30 @@
   ],
   "latestVideos": [
     {
+      "channelSlug": "ikeda-zoo",
+      "channelName": "池田動物園【公式】",
+      "facilitySlug": "ikeda-zoo",
+      "videoId": "R0Ri0vYSlac",
+      "title": "【公式】池田動物園 今年の干支お疲れ様ライブ配信中！",
+      "published": "2026-12-29T17:37:59+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "GEuKnaQeQ3c",
+      "title": "CapyHolic",
+      "published": "2026-12-29T12:30:11+00:00"
+    },
+    {
+      "channelSlug": "ikeda-zoo",
+      "channelName": "池田動物園【公式】",
+      "facilitySlug": "ikeda-zoo",
+      "videoId": "u1k1wJDXYEk",
+      "title": "わーい🙌バナナの葉っぱ貰ったよ🐴 #池田動物園 #馬 #ポニー",
+      "published": "2026-12-29T11:00:15+00:00"
+    },
+    {
       "channelSlug": "biopark",
       "channelName": "長崎バイオパーク公式",
       "facilitySlug": "nagasaki-biopark",
@@ -111,14 +135,6 @@
       "videoId": "xlHoPmmcC2Q",
       "title": "プレゼントされたりんごを楽しむくるみおばあちゃん♪#shorts #猿 #動物園",
       "published": "2026-12-29T07:23:51+00:00"
-    },
-    {
-      "channelSlug": "ikeda-zoo",
-      "channelName": "池田動物園【公式】",
-      "facilitySlug": "ikeda-zoo",
-      "videoId": "R0Ri0vYSlac",
-      "title": "【公式】池田動物園 今年の干支お疲れ様ライブ配信中！",
-      "published": "2026-12-29T03:10:44+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
@@ -217,28 +233,12 @@
       "published": "2026-12-26T13:00:31+00:00"
     },
     {
-      "channelSlug": "ikeda-zoo",
-      "channelName": "池田動物園【公式】",
-      "facilitySlug": "ikeda-zoo",
-      "videoId": "08hRDb6xM9U",
-      "title": "マスカットをパクリ🍇 #池田動物園 #岡山 #ルーセットオオコウモリ",
-      "published": "2026-12-26T11:00:04+00:00"
-    },
-    {
       "channelSlug": "saitama-childrens-zoo",
       "channelName": "埼玉県こども動物自然公園",
       "facilitySlug": "saitama-childrens-zoo",
       "videoId": "C4FsN4Jg4nI",
       "title": "カピバラ温泉",
       "published": "2026-12-26T09:00:19+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "o_XqCxWurX4",
-      "title": "First Christmas, I Gave You Fresh Grass 😂🎄 第一個聖誕節，我給你新鮮的草",
-      "published": "2026-12-25T10:15:10+00:00"
     },
     {
       "channelSlug": "saitama-childrens-zoo",
