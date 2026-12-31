@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:17:47.416Z",
+  "updatedAt": "2026-12-31T16:37:48.146Z",
   "degraded": false,
   "live": [
     {
@@ -33,6 +33,12 @@
       "startedAt": "2026-08-19T00:41:35Z"
     },
     {
+      "channelSlug": "adventure-world",
+      "videoId": "fTZlaet7OJ4",
+      "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
+      "startedAt": "2026-12-31T09:24:02Z"
+    },
+    {
       "channelSlug": "kumamoto-city-zoo-livecam",
       "videoId": "HwX9gI-t8Rs",
       "title": "【熊本市動植物園】アフリカゾウ | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Elephant)",
@@ -46,15 +52,15 @@
     },
     {
       "channelSlug": "roger-williams-zoo",
-      "videoId": "AWyuYeb3LX0",
-      "title": "Capybara Underwater Livestream Cam 2",
-      "startedAt": "2026-12-30T12:35:09Z"
+      "videoId": "R6sUgtiYJVk",
+      "title": "Capybara Underwater Livestream Cam 1",
+      "startedAt": "2026-12-31T12:30:36Z"
     },
     {
       "channelSlug": "roger-williams-zoo",
-      "videoId": "18Cj6e2h88U",
-      "title": "Capybara Underwater Livestream Cam 1",
-      "startedAt": "2026-12-30T12:34:37Z"
+      "videoId": "YrKIrZWLTLs",
+      "title": "Capybara Underwater Livestream Cam 2",
+      "startedAt": "2026-12-31T12:30:07Z"
     },
     {
       "channelSlug": "budapest-zoo",
@@ -81,15 +87,48 @@
       "startedAt": "2023-05-18T11:24:48Z"
     }
   ],
-  "upcoming": [
+  "upcoming": [],
+  "latestVideos": [
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "j9tQNAzrkok",
+      "title": "動物園から年越し配信！",
+      "published": "2026-12-31T15:26:37+00:00"
+    },
     {
       "channelSlug": "utsunomiya-zoo",
+      "channelName": "宇都宮動物園",
+      "facilitySlug": "utsunomiya-zoo",
       "videoId": "nk6ToZQyhqA",
       "title": "【ヒツジ特集】毛は1頭で約7〜8kg！？もこもこの毛のひみつ｜宇都宮動物園",
-      "scheduledAt": "2026-12-31T14:59:00Z"
-    }
-  ],
-  "latestVideos": [
+      "published": "2026-12-31T14:59:07+00:00"
+    },
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "Kw7OKJwoALg",
+      "title": "Last Grass of the Year 🌿今年最後一口草",
+      "published": "2026-12-31T11:55:01+00:00"
+    },
+    {
+      "channelSlug": "ikeda-zoo",
+      "channelName": "池田動物園【公式】",
+      "facilitySlug": "ikeda-zoo",
+      "videoId": "8prNp1-T2SI",
+      "title": "今年１年主役の午年お疲れ様でした✨砂浴びして気分が良いね🐎 #池田動物園 #岡山 #馬 #ポニー #午",
+      "published": "2026-12-31T11:00:23+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "ElEvdlrC62g",
+      "title": "今年も一年お疲れ様でした☺️",
+      "published": "2026-12-31T10:00:34+00:00"
+    },
     {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
@@ -179,52 +218,12 @@
       "published": "2026-12-29T09:00:10+00:00"
     },
     {
-      "channelSlug": "ikeda-zoo",
-      "channelName": "池田動物園【公式】",
-      "facilitySlug": "ikeda-zoo",
-      "videoId": "22NWbicVvNk",
-      "title": "何か異変に気が付いた？ #池田動物園 #岡山 #カピバラ",
-      "published": "2026-12-28T11:00:33+00:00"
-    },
-    {
       "channelSlug": "capybara-taiwan",
       "channelName": "水豚君（台湾カピバラカフェ）",
       "facilitySlug": null,
       "videoId": "FZfOlh09uKo",
       "title": "Fresh Grass, Happy Baby 🌿新鮮的草，快樂寶寶",
       "published": "2026-12-28T10:40:34+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "zdjl_8LI5yM",
-      "title": "PAWへの差し入れが美味しすぎて争奪戦になった！",
-      "published": "2026-12-28T10:00:07+00:00"
-    },
-    {
-      "channelSlug": "utsunomiya-zoo",
-      "channelName": "宇都宮動物園",
-      "facilitySlug": "utsunomiya-zoo",
-      "videoId": "nk6ToZQyhqA",
-      "title": "【ヒツジ特集】毛は1頭で約7〜8kg！？もこもこの毛のひみつ｜宇都宮動物園",
-      "published": "2026-12-28T06:25:56+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "KTYINbYMCLc",
-      "title": "The Calmest Lunch in Taiwan 🌿台灣最平靜的午餐",
-      "published": "2026-12-27T10:54:04+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "ZN-tiEmonWs",
-      "title": "順番待ち？モル橋に並ぶモルモットたち",
-      "published": "2026-12-27T09:00:34+00:00"
     },
     {
       "channelSlug": "saitama-childrens-zoo",
