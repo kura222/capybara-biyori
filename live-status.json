@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:37:48.146Z",
+  "updatedAt": "2026-12-31T22:28:16.474Z",
   "degraded": false,
   "live": [
     {
@@ -13,6 +13,12 @@
       "videoId": "Fr7dCV4fGIo",
       "title": "Bite Latvija - Kapibaras 2",
       "startedAt": "2025-11-05T14:22:02Z"
+    },
+    {
+      "channelSlug": "biopark",
+      "videoId": "G1bSar-fie0",
+      "title": "初日の出みれるか？2027",
+      "startedAt": "2026-12-31T22:02:38Z"
     },
     {
       "channelSlug": "kiryugaoka-zoo",
@@ -89,6 +95,14 @@
   ],
   "upcoming": [],
   "latestVideos": [
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "G1bSar-fie0",
+      "title": "初日の出みれるか？2027",
+      "published": "2026-12-31T22:00:38+00:00"
+    },
     {
       "channelSlug": "biopark",
       "channelName": "長崎バイオパーク公式",
@@ -208,14 +222,6 @@
       "videoId": "u1k1wJDXYEk",
       "title": "わーい🙌バナナの葉っぱ貰ったよ🐴 #池田動物園 #馬 #ポニー",
       "published": "2026-12-29T11:00:15+00:00"
-    },
-    {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "ykx-qV2z9Ek",
-      "title": "リラックスダイちゃんとコインで遊ぶピーちゃん",
-      "published": "2026-12-29T09:00:10+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
