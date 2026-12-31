@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:12:32.637Z",
+  "updatedAt": "2026-12-31T08:17:47.416Z",
   "degraded": false,
   "live": [
     {
@@ -31,12 +31,6 @@
       "videoId": "t57gEiPO5LY",
       "title": "東エリア ワイド",
       "startedAt": "2026-08-19T00:41:35Z"
-    },
-    {
-      "channelSlug": "adventure-world",
-      "videoId": "8N5xa23LpNk",
-      "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2026-12-31T00:39:08Z"
     },
     {
       "channelSlug": "kumamoto-city-zoo-livecam",
@@ -96,6 +90,30 @@
     }
   ],
   "latestVideos": [
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "FsVGLrqyivs",
+      "title": "元気に年を越せそうなコモンおばあちゃん♫#shorts #コモンマーモセット #猿",
+      "published": "2026-12-31T08:13:07+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "cEqI6EFNlwM",
+      "title": "ハクちゃんの解剖結果・・・。今年は悲しいお別れが多い一年となってしまいました。",
+      "published": "2026-12-31T07:25:21+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "lp4UueS9Y_0",
+      "title": "先日、ハクビシンのハクちゃんが天国へと旅立ちました・・・。",
+      "published": "2026-12-31T03:24:53+00:00"
+    },
     {
       "channelSlug": "ikeda-zoo",
       "channelName": "池田動物園【公式】",
@@ -161,14 +179,6 @@
       "published": "2026-12-29T09:00:10+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "xlHoPmmcC2Q",
-      "title": "プレゼントされたりんごを楽しむくるみおばあちゃん♪#shorts #猿 #動物園",
-      "published": "2026-12-29T07:23:51+00:00"
-    },
-    {
       "channelSlug": "ikeda-zoo",
       "channelName": "池田動物園【公式】",
       "facilitySlug": "ikeda-zoo",
@@ -193,14 +203,6 @@
       "published": "2026-12-28T10:00:07+00:00"
     },
     {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "3UBHJdi3yfs",
-      "title": "この動物は一体...🤔バナナのような大きなクチバシが特徴のオニオオハシです🍌寝る時はいつもこんな体勢で寝ています💤#動物園 #オニオオハシ #睡眠 #tocotoucan #zoo",
-      "published": "2026-12-28T07:25:14+00:00"
-    },
-    {
       "channelSlug": "utsunomiya-zoo",
       "channelName": "宇都宮動物園",
       "facilitySlug": "utsunomiya-zoo",
@@ -223,14 +225,6 @@
       "videoId": "ZN-tiEmonWs",
       "title": "順番待ち？モル橋に並ぶモルモットたち",
       "published": "2026-12-27T09:00:34+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "7BfKQScCU80",
-      "title": "体調を崩してしまったハクちゃん・・・。#動物園 #ハクビシン #shorts",
-      "published": "2026-12-27T08:20:02+00:00"
     },
     {
       "channelSlug": "saitama-childrens-zoo",
