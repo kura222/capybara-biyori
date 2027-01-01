@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:03:21.411Z",
+  "updatedAt": "2027-01-01T11:38:05.013Z",
   "degraded": false,
   "live": [
     {
@@ -15,16 +15,40 @@
       "startedAt": "2025-11-05T14:22:02Z"
     },
     {
-      "channelSlug": "adventure-world",
-      "videoId": "uiGaVaX3VF8",
-      "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
-      "startedAt": "2027-01-01T00:39:35Z"
+      "channelSlug": "kiryugaoka-zoo",
+      "videoId": "PhfWzO98a20",
+      "title": "東エリア スポット",
+      "startedAt": "2026-12-12T12:41:55Z"
     },
     {
-      "channelSlug": "roger-williams-zoo",
-      "videoId": "R6sUgtiYJVk",
-      "title": "Capybara Underwater Livestream Cam 1",
-      "startedAt": "2026-12-31T12:30:36Z"
+      "channelSlug": "kiryugaoka-zoo",
+      "videoId": "2S7H_oVL2mY",
+      "title": "西エリア",
+      "startedAt": "2026-12-12T12:41:54Z"
+    },
+    {
+      "channelSlug": "kiryugaoka-zoo",
+      "videoId": "t57gEiPO5LY",
+      "title": "東エリア ワイド",
+      "startedAt": "2026-08-19T00:41:35Z"
+    },
+    {
+      "channelSlug": "adventure-world",
+      "videoId": "FJ4DkArVx00",
+      "title": "【24時間生中継】コガタペンギンの赤ちゃん 見守りカメラ（見下ろし角度）",
+      "startedAt": "2027-01-01T08:22:30Z"
+    },
+    {
+      "channelSlug": "kumamoto-city-zoo-livecam",
+      "videoId": "HwX9gI-t8Rs",
+      "title": "【熊本市動植物園】アフリカゾウ | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Elephant)",
+      "startedAt": "2026-12-14T00:58:57Z"
+    },
+    {
+      "channelSlug": "kumamoto-city-zoo-livecam",
+      "videoId": "EeU_fG7pmX4",
+      "title": "【熊本市動植物園】マサイキリン | 定点ライブカメラ / Kumamoto City Zoo and Botanical Garden Live Camera(Giraffe)",
+      "startedAt": "2025-11-04T09:28:46Z"
     },
     {
       "channelSlug": "roger-williams-zoo",
@@ -59,6 +83,54 @@
   ],
   "upcoming": [],
   "latestVideos": [
+    {
+      "channelSlug": "ikeda-zoo",
+      "channelName": "池田動物園【公式】",
+      "facilitySlug": "ikeda-zoo",
+      "videoId": "VKXaqdfjXVc",
+      "title": "新年あけましておめでとうございます🎍池田動物園は明日から営業開始です。本年もどうぞよろしくお願いいたします。 #池田動物園 #岡山 #ホワイトタイガー #サンちゃん",
+      "published": "2027-01-01T11:00:27+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "PT1qya_J57U",
+      "title": "【超巨大】ビーバーにジャンボキャベツあげたら、全部持って帰ろうとしたw",
+      "published": "2027-01-01T10:00:09+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "DoQrdLEVlZE",
+      "title": "新年早々荒れた天候になりました！#shorts #秋田犬 #草津温泉",
+      "published": "2027-01-01T07:54:46+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "L0aDhS1MKwU",
+      "title": "明けましておめでとうございます。",
+      "published": "2027-01-01T07:22:51+00:00"
+    },
+    {
+      "channelSlug": "biopark",
+      "channelName": "長崎バイオパーク公式",
+      "facilitySlug": "nagasaki-biopark",
+      "videoId": "6bMPEmoJgms",
+      "title": "【LIVE】干支のウマとヒツジとカピバラ",
+      "published": "2027-01-01T06:35:51+00:00"
+    },
+    {
+      "channelSlug": "kusatsu-nettaiken",
+      "channelName": "草津熱帯圏",
+      "facilitySlug": "kusatsu-nettaiken",
+      "videoId": "jlDA1YyFYhg",
+      "title": "明けましておめでとうございます！！#shorts #ひつじ #謹賀新年",
+      "published": "2027-01-01T06:32:35+00:00"
+    },
     {
       "channelSlug": "biopark",
       "channelName": "長崎バイオパーク公式",
@@ -100,36 +172,12 @@
       "published": "2026-12-31T11:00:23+00:00"
     },
     {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "ElEvdlrC62g",
-      "title": "今年も一年お疲れ様でした☺️",
-      "published": "2026-12-31T10:00:34+00:00"
-    },
-    {
       "channelSlug": "kusatsu-nettaiken",
       "channelName": "草津熱帯圏",
       "facilitySlug": "kusatsu-nettaiken",
       "videoId": "FsVGLrqyivs",
       "title": "元気に年を越せそうなコモンおばあちゃん♫#shorts #コモンマーモセット #猿",
       "published": "2026-12-31T08:13:07+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "cEqI6EFNlwM",
-      "title": "ハクちゃんの解剖結果・・・。今年は悲しいお別れが多い一年となってしまいました。",
-      "published": "2026-12-31T07:25:21+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "lp4UueS9Y_0",
-      "title": "先日、ハクビシンのハクちゃんが天国へと旅立ちました・・・。",
-      "published": "2026-12-31T03:24:53+00:00"
     },
     {
       "channelSlug": "ikeda-zoo",
@@ -148,22 +196,6 @@
       "published": "2026-12-30T11:00:12+00:00"
     },
     {
-      "channelSlug": "biopark",
-      "channelName": "長崎バイオパーク公式",
-      "facilitySlug": "nagasaki-biopark",
-      "videoId": "MtYbAg_IgbM",
-      "title": "【卒業】バイオパークでの思い出を振り返る、最後の密着です。【齋藤さん編】",
-      "published": "2026-12-30T10:00:06+00:00"
-    },
-    {
-      "channelSlug": "kusatsu-nettaiken",
-      "channelName": "草津熱帯圏",
-      "facilitySlug": "kusatsu-nettaiken",
-      "videoId": "fZUkkfeFF6k",
-      "title": "悲しい報告です。ハクビシンのハクちゃんが天国へと旅立ちました。",
-      "published": "2026-12-30T07:15:43+00:00"
-    },
-    {
       "channelSlug": "ikeda-zoo",
       "channelName": "池田動物園【公式】",
       "facilitySlug": "ikeda-zoo",
@@ -178,14 +210,6 @@
       "videoId": "GEuKnaQeQ3c",
       "title": "CapyHolic",
       "published": "2026-12-29T12:30:11+00:00"
-    },
-    {
-      "channelSlug": "ikeda-zoo",
-      "channelName": "池田動物園【公式】",
-      "facilitySlug": "ikeda-zoo",
-      "videoId": "u1k1wJDXYEk",
-      "title": "わーい🙌バナナの葉っぱ貰ったよ🐴 #池田動物園 #馬 #ポニー",
-      "published": "2026-12-29T11:00:15+00:00"
     },
     {
       "channelSlug": "capybara-taiwan",
