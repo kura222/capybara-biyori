@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:38:05.013Z",
+  "updatedAt": "2027-01-01T19:26:10.862Z",
   "degraded": false,
   "live": [
     {
@@ -52,9 +52,15 @@
     },
     {
       "channelSlug": "roger-williams-zoo",
-      "videoId": "YrKIrZWLTLs",
+      "videoId": "ugEDNGOaKWI",
       "title": "Capybara Underwater Livestream Cam 2",
-      "startedAt": "2026-12-31T12:30:07Z"
+      "startedAt": "2027-01-01T12:52:09Z"
+    },
+    {
+      "channelSlug": "roger-williams-zoo",
+      "videoId": "4uMwiORXw_U",
+      "title": "Capybara Underwater Livestream Cam 1",
+      "startedAt": "2027-01-01T12:51:38Z"
     },
     {
       "channelSlug": "budapest-zoo",
@@ -83,6 +89,14 @@
   ],
   "upcoming": [],
   "latestVideos": [
+    {
+      "channelSlug": "capybara-taiwan",
+      "channelName": "水豚君（台湾カピバラカフェ）",
+      "facilitySlug": null,
+      "videoId": "4uGrYjSQ1BY",
+      "title": "Capy New Year! 🎉🐹 水豚新年快樂",
+      "published": "2027-01-01T14:20:36+00:00"
+    },
     {
       "channelSlug": "ikeda-zoo",
       "channelName": "池田動物園【公式】",
@@ -210,14 +224,6 @@
       "videoId": "GEuKnaQeQ3c",
       "title": "CapyHolic",
       "published": "2026-12-29T12:30:11+00:00"
-    },
-    {
-      "channelSlug": "capybara-taiwan",
-      "channelName": "水豚君（台湾カピバラカフェ）",
-      "facilitySlug": null,
-      "videoId": "FZfOlh09uKo",
-      "title": "Fresh Grass, Happy Baby 🌿新鮮的草，快樂寶寶",
-      "published": "2026-12-28T10:40:34+00:00"
     },
     {
       "channelSlug": "saitama-childrens-zoo",
